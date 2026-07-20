@@ -1,0 +1,4129 @@
+ Volume in drive D is New Volume
+ Volume Serial Number is 7417-04C2
+
+ Directory of D:\Projects\IMS\ci4\public\assets
+
+07/18/2026  07:03 PM    <DIR>          .
+07/18/2026  07:03 PM    <DIR>          ..
+07/18/2026  07:03 PM                 0 dirlist.txt
+07/18/2026  06:33 PM    <DIR>          dist
+07/18/2026  06:33 PM    <DIR>          js
+07/18/2026  06:34 PM    <DIR>          plugins
+               1 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\dist
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          img
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\dist\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM         1,559,615 adminlte.css
+02/08/2022  02:03 AM         2,405,822 adminlte.css.map
+02/08/2022  02:03 AM         1,396,747 adminlte.min.css
+02/08/2022  02:03 AM         3,846,965 adminlte.min.css.map
+07/18/2026  06:33 PM    <DIR>          alt
+               4 File(s)      9,209,149 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\dist\css\alt
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM           393,293 adminlte.components.css
+02/08/2022  02:03 AM           601,309 adminlte.components.css.map
+02/08/2022  02:03 AM           358,450 adminlte.components.min.css
+02/08/2022  02:03 AM           951,543 adminlte.components.min.css.map
+02/08/2022  02:03 AM           812,720 adminlte.core.css
+02/08/2022  02:03 AM         1,357,088 adminlte.core.css.map
+02/08/2022  02:03 AM           715,345 adminlte.core.min.css
+02/08/2022  02:03 AM         2,046,784 adminlte.core.min.css.map
+02/08/2022  02:03 AM            40,433 adminlte.extra-components.css
+02/08/2022  02:03 AM           138,081 adminlte.extra-components.css.map
+02/08/2022  02:03 AM            34,347 adminlte.extra-components.min.css
+02/08/2022  02:03 AM            89,877 adminlte.extra-components.min.css.map
+02/08/2022  02:03 AM           993,233 adminlte.light.css
+02/08/2022  02:03 AM         1,741,831 adminlte.light.css.map
+02/08/2022  02:03 AM           875,714 adminlte.light.min.css
+02/08/2022  02:03 AM         2,622,810 adminlte.light.min.css.map
+02/08/2022  02:03 AM            19,814 adminlte.pages.css
+02/08/2022  02:03 AM           104,787 adminlte.pages.css.map
+02/08/2022  02:03 AM            16,448 adminlte.pages.min.css
+02/08/2022  02:03 AM            60,623 adminlte.pages.min.css.map
+02/08/2022  02:03 AM           317,481 adminlte.plugins.css
+02/08/2022  02:03 AM           489,273 adminlte.plugins.css.map
+02/08/2022  02:03 AM           290,881 adminlte.plugins.min.css
+02/08/2022  02:03 AM           436,535 adminlte.plugins.min.css.map
+              24 File(s)     15,508,700 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\dist\img
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,637 AdminLTELogo.png
+02/08/2022  02:03 AM             8,118 avatar.png
+02/08/2022  02:03 AM             8,265 avatar2.png
+02/08/2022  02:03 AM             9,246 avatar3.png
+02/08/2022  02:03 AM            13,543 avatar4.png
+02/08/2022  02:03 AM             7,587 avatar5.png
+02/08/2022  02:03 AM           123,766 boxed-bg.jpg
+02/08/2022  02:03 AM            43,676 boxed-bg.png
+07/18/2026  06:33 PM    <DIR>          credit
+02/08/2022  02:03 AM               339 default-150x150.png
+02/08/2022  02:03 AM             1,139 icons.png
+02/08/2022  02:03 AM           662,169 photo1.png
+02/08/2022  02:03 AM           422,537 photo2.png
+02/08/2022  02:03 AM           370,563 photo3.jpg
+02/08/2022  02:03 AM         1,145,510 photo4.jpg
+02/08/2022  02:03 AM            45,269 prod-1.jpg
+02/08/2022  02:03 AM            32,224 prod-2.jpg
+02/08/2022  02:03 AM            21,025 prod-3.jpg
+02/08/2022  02:03 AM            26,459 prod-4.jpg
+02/08/2022  02:03 AM            32,090 prod-5.jpg
+02/08/2022  02:03 AM             2,750 user1-128x128.jpg
+02/08/2022  02:03 AM             6,905 user2-160x160.jpg
+02/08/2022  02:03 AM             3,398 user3-128x128.jpg
+02/08/2022  02:03 AM             3,455 user4-128x128.jpg
+02/08/2022  02:03 AM             6,415 user5-128x128.jpg
+02/08/2022  02:03 AM             4,250 user6-128x128.jpg
+02/08/2022  02:03 AM             6,363 user7-128x128.jpg
+02/08/2022  02:03 AM             4,983 user8-128x128.jpg
+              27 File(s)      3,014,681 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\dist\img\credit
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,162 american-express.png
+02/08/2022  02:03 AM             1,577 cirrus.png
+02/08/2022  02:03 AM             1,575 mastercard.png
+02/08/2022  02:03 AM             1,976 paypal.png
+02/08/2022  02:03 AM             1,219 paypal2.png
+02/08/2022  02:03 AM             1,062 visa.png
+               6 File(s)          9,571 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\dist\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             1,171 .eslintrc.json
+02/08/2022  02:03 AM           104,260 adminlte.js
+02/08/2022  02:03 AM           179,858 adminlte.js.map
+02/08/2022  02:03 AM            46,369 adminlte.min.js
+02/08/2022  02:03 AM           135,565 adminlte.min.js.map
+02/08/2022  02:03 AM            22,628 demo.js
+07/18/2026  06:33 PM    <DIR>          pages
+               6 File(s)        489,851 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\dist\js\pages
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,359 dashboard.js
+02/08/2022  02:03 AM             6,299 dashboard2.js
+02/08/2022  02:03 AM             3,487 dashboard3.js
+               3 File(s)         17,145 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/16/2026  02:12 PM            12,093 broadcast.js
+07/14/2026  10:16 AM               797 common.js
+07/17/2026  10:17 AM            10,273 conversation copy.js
+07/17/2026  11:46 AM            11,264 conversation.js
+07/16/2026  06:39 PM             7,340 dashboard.js
+07/14/2026  09:06 AM             6,881 instance.js
+07/14/2026  05:46 PM             2,871 message.js
+07/14/2026  11:01 AM             2,114 queue.js
+               8 File(s)         53,633 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          bootstrap
+07/18/2026  06:33 PM    <DIR>          bootstrap-colorpicker
+07/18/2026  06:33 PM    <DIR>          bootstrap-slider
+07/18/2026  06:33 PM    <DIR>          bootstrap-switch
+07/18/2026  06:33 PM    <DIR>          bootstrap4-duallistbox
+07/18/2026  06:33 PM    <DIR>          bs-custom-file-input
+07/18/2026  06:33 PM    <DIR>          bs-stepper
+07/18/2026  06:33 PM    <DIR>          chart.js
+07/18/2026  06:33 PM    <DIR>          codemirror
+07/18/2026  06:33 PM    <DIR>          datatables
+07/18/2026  06:33 PM    <DIR>          datatables-autofill
+07/18/2026  06:33 PM    <DIR>          datatables-bs4
+07/18/2026  06:33 PM    <DIR>          datatables-buttons
+07/18/2026  06:33 PM    <DIR>          datatables-colreorder
+07/18/2026  06:33 PM    <DIR>          datatables-fixedcolumns
+07/18/2026  06:33 PM    <DIR>          datatables-fixedheader
+07/18/2026  06:33 PM    <DIR>          datatables-keytable
+07/18/2026  06:33 PM    <DIR>          datatables-responsive
+07/18/2026  06:33 PM    <DIR>          datatables-rowgroup
+07/18/2026  06:33 PM    <DIR>          datatables-rowreorder
+07/18/2026  06:33 PM    <DIR>          datatables-scroller
+07/18/2026  06:33 PM    <DIR>          datatables-searchbuilder
+07/18/2026  06:33 PM    <DIR>          datatables-searchpanes
+07/18/2026  06:33 PM    <DIR>          datatables-select
+07/18/2026  06:33 PM    <DIR>          daterangepicker
+07/18/2026  06:33 PM    <DIR>          dropzone
+07/18/2026  06:33 PM    <DIR>          ekko-lightbox
+07/18/2026  06:33 PM    <DIR>          fastclick
+07/18/2026  06:33 PM    <DIR>          filterizr
+07/18/2026  06:33 PM    <DIR>          flag-icon-css
+07/18/2026  06:33 PM    <DIR>          flot
+07/18/2026  06:33 PM    <DIR>          fontawesome-free
+07/18/2026  06:34 PM    <DIR>          fullcalendar
+07/18/2026  06:34 PM    <DIR>          icheck-bootstrap
+07/18/2026  06:34 PM    <DIR>          inputmask
+07/18/2026  06:34 PM    <DIR>          ion-rangeslider
+07/18/2026  06:34 PM    <DIR>          jquery
+07/18/2026  06:34 PM    <DIR>          jquery-knob
+07/18/2026  06:34 PM    <DIR>          jquery-mapael
+07/18/2026  06:34 PM    <DIR>          jquery-mousewheel
+07/18/2026  06:34 PM    <DIR>          jquery-ui
+07/18/2026  06:34 PM    <DIR>          jquery-validation
+07/18/2026  06:34 PM    <DIR>          jqvmap
+07/18/2026  06:34 PM    <DIR>          jsgrid
+07/18/2026  06:34 PM    <DIR>          jszip
+07/18/2026  06:34 PM    <DIR>          moment
+07/18/2026  06:34 PM    <DIR>          overlayScrollbars
+07/18/2026  06:34 PM    <DIR>          pace-progress
+07/18/2026  06:34 PM    <DIR>          pdfmake
+07/18/2026  06:34 PM    <DIR>          popper
+07/18/2026  06:34 PM    <DIR>          raphael
+07/18/2026  06:34 PM    <DIR>          select2
+07/18/2026  06:34 PM    <DIR>          select2-bootstrap4-theme
+07/18/2026  06:34 PM    <DIR>          sparklines
+07/18/2026  06:34 PM    <DIR>          summernote
+07/18/2026  06:34 PM    <DIR>          sweetalert2
+07/18/2026  06:34 PM    <DIR>          sweetalert2-theme-bootstrap-4
+07/18/2026  06:34 PM    <DIR>          tempusdominus-bootstrap-4
+07/18/2026  06:34 PM    <DIR>          toastr
+07/18/2026  06:34 PM    <DIR>          uplot
+07/18/2026  06:34 PM    <DIR>          xlsx
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\bootstrap
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\bootstrap\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM           230,462 bootstrap.bundle.js
+02/08/2022  02:03 AM           402,657 bootstrap.bundle.js.map
+02/08/2022  02:03 AM            83,253 bootstrap.bundle.min.js
+02/08/2022  02:03 AM           311,239 bootstrap.bundle.min.js.map
+02/08/2022  02:03 AM           137,577 bootstrap.js
+02/08/2022  02:03 AM           247,551 bootstrap.js.map
+02/08/2022  02:03 AM            62,440 bootstrap.min.js
+02/08/2022  02:03 AM           187,646 bootstrap.min.js.map
+               8 File(s)      1,662,825 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\bootstrap-colorpicker
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\bootstrap-colorpicker\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            11,601 bootstrap-colorpicker.css
+02/08/2022  02:03 AM            19,103 bootstrap-colorpicker.css.map
+02/08/2022  02:03 AM             9,495 bootstrap-colorpicker.min.css
+02/08/2022  02:03 AM            27,136 bootstrap-colorpicker.min.css.map
+               4 File(s)         67,335 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\bootstrap-colorpicker\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM           165,706 bootstrap-colorpicker.js
+02/08/2022  02:03 AM           197,306 bootstrap-colorpicker.js.map
+02/08/2022  02:03 AM            98,019 bootstrap-colorpicker.min.js
+02/08/2022  02:03 AM           206,925 bootstrap-colorpicker.min.js.map
+               4 File(s)        667,956 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\bootstrap-slider
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            71,582 bootstrap-slider.js
+02/08/2022  02:03 AM            38,829 bootstrap-slider.min.js
+07/18/2026  06:33 PM    <DIR>          css
+               2 File(s)        110,411 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\bootstrap-slider\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            12,347 bootstrap-slider.css
+02/08/2022  02:03 AM            11,184 bootstrap-slider.min.css
+               2 File(s)         23,531 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\bootstrap-switch
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\bootstrap-switch\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          bootstrap2
+07/18/2026  06:33 PM    <DIR>          bootstrap3
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\bootstrap-switch\css\bootstrap2
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            23,705 bootstrap-switch.css
+02/08/2022  02:03 AM            19,904 bootstrap-switch.min.css
+               2 File(s)         43,609 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\bootstrap-switch\css\bootstrap3
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             6,352 bootstrap-switch.css
+02/08/2022  02:03 AM             5,612 bootstrap-switch.min.css
+               2 File(s)         11,964 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\bootstrap-switch\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            26,277 bootstrap-switch.js
+02/08/2022  02:03 AM            14,920 bootstrap-switch.min.js
+               2 File(s)         41,197 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\bootstrap4-duallistbox
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,064 bootstrap-duallistbox.css
+02/08/2022  02:03 AM             1,552 bootstrap-duallistbox.min.css
+02/08/2022  02:03 AM            33,229 jquery.bootstrap-duallistbox.js
+02/08/2022  02:03 AM            16,859 jquery.bootstrap-duallistbox.min.js
+               4 File(s)         53,704 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\bs-custom-file-input
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             5,009 bs-custom-file-input.js
+02/08/2022  02:03 AM            10,377 bs-custom-file-input.js.map
+02/08/2022  02:03 AM             2,338 bs-custom-file-input.min.js
+02/08/2022  02:03 AM             7,435 bs-custom-file-input.min.js.map
+               4 File(s)         25,159 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\bs-stepper
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\bs-stepper\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,845 bs-stepper.css
+02/08/2022  02:03 AM             5,308 bs-stepper.css.map
+02/08/2022  02:03 AM             3,231 bs-stepper.min.css
+02/08/2022  02:03 AM             9,596 bs-stepper.min.css.map
+               4 File(s)         21,980 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\bs-stepper\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            13,023 bs-stepper.js
+02/08/2022  02:03 AM            25,589 bs-stepper.js.map
+02/08/2022  02:03 AM             6,226 bs-stepper.min.js
+02/08/2022  02:03 AM            18,729 bs-stepper.min.js.map
+               4 File(s)         63,567 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\chart.js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM           593,984 Chart.bundle.js
+02/08/2022  02:03 AM           226,496 Chart.bundle.min.js
+02/08/2022  02:03 AM               811 Chart.css
+02/08/2022  02:03 AM           443,106 Chart.js
+02/08/2022  02:03 AM               521 Chart.min.css
+02/08/2022  02:03 AM           173,077 Chart.min.js
+               6 File(s)      1,437,995 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          addon
+02/08/2022  02:03 AM             8,720 codemirror.css
+02/08/2022  02:03 AM           400,195 codemirror.js
+07/18/2026  06:33 PM    <DIR>          keymap
+07/18/2026  06:33 PM    <DIR>          mode
+07/18/2026  06:33 PM    <DIR>          theme
+               2 File(s)        408,915 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\addon
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          comment
+07/18/2026  06:33 PM    <DIR>          dialog
+07/18/2026  06:33 PM    <DIR>          display
+07/18/2026  06:33 PM    <DIR>          edit
+07/18/2026  06:33 PM    <DIR>          fold
+07/18/2026  06:33 PM    <DIR>          hint
+07/18/2026  06:33 PM    <DIR>          lint
+07/18/2026  06:33 PM    <DIR>          merge
+07/18/2026  06:33 PM    <DIR>          mode
+07/18/2026  06:33 PM    <DIR>          runmode
+07/18/2026  06:33 PM    <DIR>          scroll
+07/18/2026  06:33 PM    <DIR>          search
+07/18/2026  06:33 PM    <DIR>          selection
+07/18/2026  06:33 PM    <DIR>          tern
+07/18/2026  06:33 PM    <DIR>          wrap
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\addon\comment
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             9,193 comment.js
+02/08/2022  02:03 AM             4,847 continuecomment.js
+               2 File(s)         14,040 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\addon\dialog
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM               507 dialog.css
+02/08/2022  02:03 AM             5,250 dialog.js
+               2 File(s)          5,757 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\addon\display
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             1,544 autorefresh.js
+02/08/2022  02:03 AM               116 fullscreen.css
+02/08/2022  02:03 AM             1,495 fullscreen.js
+02/08/2022  02:03 AM             4,659 panel.js
+02/08/2022  02:03 AM             2,829 placeholder.js
+02/08/2022  02:03 AM             1,916 rulers.js
+               6 File(s)         12,559 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\addon\edit
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,121 closebrackets.js
+02/08/2022  02:03 AM             8,542 closetag.js
+02/08/2022  02:03 AM             3,947 continuelist.js
+02/08/2022  02:03 AM             6,816 matchbrackets.js
+02/08/2022  02:03 AM             2,356 matchtags.js
+02/08/2022  02:03 AM             1,004 trailingspace.js
+               6 File(s)         29,786 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\addon\fold
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,473 brace-fold.js
+02/08/2022  02:03 AM             2,162 comment-fold.js
+02/08/2022  02:03 AM             4,983 foldcode.js
+02/08/2022  02:03 AM               435 foldgutter.css
+02/08/2022  02:03 AM             5,368 foldgutter.js
+02/08/2022  02:03 AM             1,674 indent-fold.js
+02/08/2022  02:03 AM             1,606 markdown-fold.js
+02/08/2022  02:03 AM             6,700 xml-fold.js
+               8 File(s)         27,401 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\addon\hint
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             1,681 anyword-hint.js
+02/08/2022  02:03 AM             2,578 css-hint.js
+02/08/2022  02:03 AM            11,456 html-hint.js
+02/08/2022  02:03 AM             6,853 javascript-hint.js
+02/08/2022  02:03 AM               623 show-hint.css
+02/08/2022  02:03 AM            19,979 show-hint.js
+02/08/2022  02:03 AM             9,604 sql-hint.js
+02/08/2022  02:03 AM             5,703 xml-hint.js
+               8 File(s)         58,477 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\addon\lint
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             1,466 coffeescript-lint.js
+02/08/2022  02:03 AM             1,310 css-lint.js
+02/08/2022  02:03 AM             1,989 html-lint.js
+02/08/2022  02:03 AM             2,159 javascript-lint.js
+02/08/2022  02:03 AM             1,333 json-lint.js
+02/08/2022  02:03 AM             3,035 lint.css
+02/08/2022  02:03 AM             9,985 lint.js
+02/08/2022  02:03 AM             1,255 yaml-lint.js
+               8 File(s)         22,532 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\addon\merge
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,423 merge.css
+02/08/2022  02:03 AM            38,043 merge.js
+               2 File(s)         41,466 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\addon\mode
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,541 loadmode.js
+02/08/2022  02:03 AM             5,189 multiplex.js
+02/08/2022  02:03 AM             1,365 multiplex_test.js
+02/08/2022  02:03 AM             3,241 overlay.js
+02/08/2022  02:03 AM             8,074 simple.js
+               5 File(s)         20,410 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\addon\runmode
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             1,304 colorize.js
+02/08/2022  02:03 AM            12,049 runmode-standalone.js
+02/08/2022  02:03 AM             2,773 runmode.js
+02/08/2022  02:03 AM            11,494 runmode.node.js
+               4 File(s)         27,620 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\addon\scroll
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,628 annotatescrollbar.js
+02/08/2022  02:03 AM             1,582 scrollpastend.js
+02/08/2022  02:03 AM             1,347 simplescrollbars.css
+02/08/2022  02:03 AM             5,463 simplescrollbars.js
+               4 File(s)         13,020 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\addon\search
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,141 jump-to-line.js
+02/08/2022  02:03 AM             6,214 match-highlighter.js
+02/08/2022  02:03 AM               188 matchesonscrollbar.css
+02/08/2022  02:03 AM             3,856 matchesonscrollbar.js
+02/08/2022  02:03 AM            11,712 search.js
+02/08/2022  02:03 AM            12,232 searchcursor.js
+               6 File(s)         36,343 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\addon\selection
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,507 active-line.js
+02/08/2022  02:03 AM             3,847 mark-selection.js
+02/08/2022  02:03 AM             3,293 selection-pointer.js
+               3 File(s)          9,647 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\addon\tern
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             1,872 tern.css
+02/08/2022  02:03 AM            26,219 tern.js
+02/08/2022  02:03 AM             1,209 worker.js
+               3 File(s)         29,300 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\addon\wrap
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             6,107 hardwrap.js
+               1 File(s)          6,107 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\keymap
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            16,334 emacs.js
+02/08/2022  02:03 AM            26,692 sublime.js
+02/08/2022  02:03 AM           224,320 vim.js
+               3 File(s)        267,346 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          apl
+07/18/2026  06:33 PM    <DIR>          asciiarmor
+07/18/2026  06:33 PM    <DIR>          asn.1
+07/18/2026  06:33 PM    <DIR>          asterisk
+07/18/2026  06:33 PM    <DIR>          brainfuck
+07/18/2026  06:33 PM    <DIR>          clike
+07/18/2026  06:33 PM    <DIR>          clojure
+07/18/2026  06:33 PM    <DIR>          cmake
+07/18/2026  06:33 PM    <DIR>          cobol
+07/18/2026  06:33 PM    <DIR>          coffeescript
+07/18/2026  06:33 PM    <DIR>          commonlisp
+07/18/2026  06:33 PM    <DIR>          crystal
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          cypher
+07/18/2026  06:33 PM    <DIR>          d
+07/18/2026  06:33 PM    <DIR>          dart
+07/18/2026  06:33 PM    <DIR>          diff
+07/18/2026  06:33 PM    <DIR>          django
+07/18/2026  06:33 PM    <DIR>          dockerfile
+07/18/2026  06:33 PM    <DIR>          dtd
+07/18/2026  06:33 PM    <DIR>          dylan
+07/18/2026  06:33 PM    <DIR>          ebnf
+07/18/2026  06:33 PM    <DIR>          ecl
+07/18/2026  06:33 PM    <DIR>          eiffel
+07/18/2026  06:33 PM    <DIR>          elm
+07/18/2026  06:33 PM    <DIR>          erlang
+07/18/2026  06:33 PM    <DIR>          factor
+07/18/2026  06:33 PM    <DIR>          fcl
+07/18/2026  06:33 PM    <DIR>          forth
+07/18/2026  06:33 PM    <DIR>          fortran
+07/18/2026  06:33 PM    <DIR>          gas
+07/18/2026  06:33 PM    <DIR>          gfm
+07/18/2026  06:33 PM    <DIR>          gherkin
+07/18/2026  06:33 PM    <DIR>          go
+07/18/2026  06:33 PM    <DIR>          groovy
+07/18/2026  06:33 PM    <DIR>          haml
+07/18/2026  06:33 PM    <DIR>          handlebars
+07/18/2026  06:33 PM    <DIR>          haskell
+07/18/2026  06:33 PM    <DIR>          haskell-literate
+07/18/2026  06:33 PM    <DIR>          haxe
+07/18/2026  06:33 PM    <DIR>          htmlembedded
+07/18/2026  06:33 PM    <DIR>          htmlmixed
+07/18/2026  06:33 PM    <DIR>          http
+07/18/2026  06:33 PM    <DIR>          idl
+07/18/2026  06:33 PM    <DIR>          javascript
+07/18/2026  06:33 PM    <DIR>          jinja2
+07/18/2026  06:33 PM    <DIR>          jsx
+07/18/2026  06:33 PM    <DIR>          julia
+07/18/2026  06:33 PM    <DIR>          livescript
+07/18/2026  06:33 PM    <DIR>          lua
+07/18/2026  06:33 PM    <DIR>          markdown
+07/18/2026  06:33 PM    <DIR>          mathematica
+07/18/2026  06:33 PM    <DIR>          mbox
+02/08/2022  02:03 AM            15,924 meta.js
+07/18/2026  06:33 PM    <DIR>          mirc
+07/18/2026  06:33 PM    <DIR>          mllike
+07/18/2026  06:33 PM    <DIR>          modelica
+07/18/2026  06:33 PM    <DIR>          mscgen
+07/18/2026  06:33 PM    <DIR>          mumps
+07/18/2026  06:33 PM    <DIR>          nginx
+07/18/2026  06:33 PM    <DIR>          nsis
+07/18/2026  06:33 PM    <DIR>          ntriples
+07/18/2026  06:33 PM    <DIR>          octave
+07/18/2026  06:33 PM    <DIR>          oz
+07/18/2026  06:33 PM    <DIR>          pascal
+07/18/2026  06:33 PM    <DIR>          pegjs
+07/18/2026  06:33 PM    <DIR>          perl
+07/18/2026  06:33 PM    <DIR>          php
+07/18/2026  06:33 PM    <DIR>          pig
+07/18/2026  06:33 PM    <DIR>          powershell
+07/18/2026  06:33 PM    <DIR>          properties
+07/18/2026  06:33 PM    <DIR>          protobuf
+07/18/2026  06:33 PM    <DIR>          pug
+07/18/2026  06:33 PM    <DIR>          puppet
+07/18/2026  06:33 PM    <DIR>          python
+07/18/2026  06:33 PM    <DIR>          q
+07/18/2026  06:33 PM    <DIR>          r
+07/18/2026  06:33 PM    <DIR>          rpm
+07/18/2026  06:33 PM    <DIR>          rst
+07/18/2026  06:33 PM    <DIR>          ruby
+07/18/2026  06:33 PM    <DIR>          rust
+07/18/2026  06:33 PM    <DIR>          sas
+07/18/2026  06:33 PM    <DIR>          sass
+07/18/2026  06:33 PM    <DIR>          scheme
+07/18/2026  06:33 PM    <DIR>          shell
+07/18/2026  06:33 PM    <DIR>          sieve
+07/18/2026  06:33 PM    <DIR>          slim
+07/18/2026  06:33 PM    <DIR>          smalltalk
+07/18/2026  06:33 PM    <DIR>          smarty
+07/18/2026  06:33 PM    <DIR>          solr
+07/18/2026  06:33 PM    <DIR>          soy
+07/18/2026  06:33 PM    <DIR>          sparql
+07/18/2026  06:33 PM    <DIR>          spreadsheet
+07/18/2026  06:33 PM    <DIR>          sql
+07/18/2026  06:33 PM    <DIR>          stex
+07/18/2026  06:33 PM    <DIR>          stylus
+07/18/2026  06:33 PM    <DIR>          swift
+07/18/2026  06:33 PM    <DIR>          tcl
+07/18/2026  06:33 PM    <DIR>          textile
+07/18/2026  06:33 PM    <DIR>          tiddlywiki
+07/18/2026  06:33 PM    <DIR>          tiki
+07/18/2026  06:33 PM    <DIR>          toml
+07/18/2026  06:33 PM    <DIR>          tornado
+07/18/2026  06:33 PM    <DIR>          troff
+07/18/2026  06:33 PM    <DIR>          ttcn
+07/18/2026  06:33 PM    <DIR>          ttcn-cfg
+07/18/2026  06:33 PM    <DIR>          turtle
+07/18/2026  06:33 PM    <DIR>          twig
+07/18/2026  06:33 PM    <DIR>          vb
+07/18/2026  06:33 PM    <DIR>          vbscript
+07/18/2026  06:33 PM    <DIR>          velocity
+07/18/2026  06:33 PM    <DIR>          verilog
+07/18/2026  06:33 PM    <DIR>          vhdl
+07/18/2026  06:33 PM    <DIR>          vue
+07/18/2026  06:33 PM    <DIR>          wast
+07/18/2026  06:33 PM    <DIR>          webidl
+07/18/2026  06:33 PM    <DIR>          xml
+07/18/2026  06:33 PM    <DIR>          xquery
+07/18/2026  06:33 PM    <DIR>          yacas
+07/18/2026  06:33 PM    <DIR>          yaml
+07/18/2026  06:33 PM    <DIR>          yaml-frontmatter
+07/18/2026  06:33 PM    <DIR>          z80
+               1 File(s)         15,924 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\apl
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,737 apl.js
+               1 File(s)          4,737 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\asciiarmor
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,447 asciiarmor.js
+               1 File(s)          2,447 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\asn.1
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,736 asn.1.js
+               1 File(s)          7,736 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\asterisk
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             8,140 asterisk.js
+               1 File(s)          8,140 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\brainfuck
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,175 brainfuck.js
+               1 File(s)          2,175 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\clike
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            37,045 clike.js
+               1 File(s)         37,045 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\clojure
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            15,389 clojure.js
+               1 File(s)         15,389 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\cmake
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,601 cmake.js
+               1 File(s)          2,601 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\cobol
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            10,323 cobol.js
+               1 File(s)         10,323 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\coffeescript
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            10,036 coffeescript.js
+               1 File(s)         10,036 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\commonlisp
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,595 commonlisp.js
+               1 File(s)          4,595 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\crystal
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            12,863 crystal.js
+               1 File(s)         12,863 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            40,846 css.js
+               1 File(s)         40,846 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\cypher
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,107 cypher.js
+               1 File(s)          7,107 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\d
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,704 d.js
+               1 File(s)          7,704 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\dart
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             5,488 dart.js
+               1 File(s)          5,488 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\diff
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             1,139 diff.js
+               1 File(s)          1,139 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\django
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            11,792 django.js
+               1 File(s)         11,792 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\dockerfile
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,739 dockerfile.js
+               1 File(s)          4,739 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\dtd
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,813 dtd.js
+               1 File(s)          4,813 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\dylan
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            10,113 dylan.js
+               1 File(s)         10,113 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\ebnf
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             6,070 ebnf.js
+               1 File(s)          6,070 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\ecl
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             8,844 ecl.js
+               1 File(s)          8,844 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\eiffel
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,745 eiffel.js
+               1 File(s)          3,745 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\elm
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             5,629 elm.js
+               1 File(s)          5,629 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\erlang
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            18,874 erlang.js
+               1 File(s)         18,874 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\factor
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,557 factor.js
+               1 File(s)          3,557 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\fcl
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,704 fcl.js
+               1 File(s)          4,704 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\forth
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             5,231 forth.js
+               1 File(s)          5,231 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\fortran
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             8,632 fortran.js
+               1 File(s)          8,632 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\gas
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             9,145 gas.js
+               1 File(s)          9,145 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\gfm
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             5,104 gfm.js
+               1 File(s)          5,104 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\gherkin
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            13,258 gherkin.js
+               1 File(s)         13,258 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\go
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             6,031 go.js
+               1 File(s)          6,031 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\groovy
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,984 groovy.js
+               1 File(s)          7,984 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\haml
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             5,355 haml.js
+               1 File(s)          5,355 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\handlebars
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,406 handlebars.js
+               1 File(s)          2,406 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\haskell
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             8,165 haskell.js
+               1 File(s)          8,165 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\haskell-literate
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             1,391 haskell-literate.js
+               1 File(s)          1,391 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\haxe
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            17,564 haxe.js
+               1 File(s)         17,564 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\htmlembedded
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             1,721 htmlembedded.js
+               1 File(s)          1,721 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\htmlmixed
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             5,684 htmlmixed.js
+               1 File(s)          5,684 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\http
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,796 http.js
+               1 File(s)          2,796 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\idl
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            14,891 idl.js
+               1 File(s)         14,891 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\javascript
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            38,890 javascript.js
+               1 File(s)         38,890 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\jinja2
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,391 jinja2.js
+               1 File(s)          4,391 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\jsx
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             5,231 jsx.js
+               1 File(s)          5,231 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\julia
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            11,345 julia.js
+               1 File(s)         11,345 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\livescript
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,669 livescript.js
+               1 File(s)          7,669 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\lua
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             6,003 lua.js
+               1 File(s)          6,003 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\markdown
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            31,323 markdown.js
+               1 File(s)         31,323 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\mathematica
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             5,639 mathematica.js
+               1 File(s)          5,639 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\mbox
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,650 mbox.js
+               1 File(s)          3,650 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\mirc
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            10,078 mirc.js
+               1 File(s)         10,078 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\mllike
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             8,723 mllike.js
+               1 File(s)          8,723 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\modelica
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             6,934 modelica.js
+               1 File(s)          6,934 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\mscgen
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             6,915 mscgen.js
+               1 File(s)          6,915 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\mumps
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             5,354 mumps.js
+               1 File(s)          5,354 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\nginx
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            10,165 nginx.js
+               1 File(s)         10,165 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\nsis
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             8,056 nsis.js
+               1 File(s)          8,056 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\ntriples
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,042 ntriples.js
+               1 File(s)          7,042 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\octave
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,526 octave.js
+               1 File(s)          4,526 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\oz
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             6,661 oz.js
+               1 File(s)          6,661 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\pascal
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,205 pascal.js
+               1 File(s)          4,205 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\pegjs
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,570 pegjs.js
+               1 File(s)          3,570 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\perl
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            56,082 perl.js
+               1 File(s)         56,082 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\php
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            18,337 php.js
+               1 File(s)         18,337 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\pig
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             5,811 pig.js
+               1 File(s)          5,811 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\powershell
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            12,919 powershell.js
+               1 File(s)         12,919 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\properties
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,172 properties.js
+               1 File(s)          2,172 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\protobuf
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,190 protobuf.js
+               1 File(s)          2,190 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\pug
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            15,989 pug.js
+               1 File(s)         15,989 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\puppet
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,573 puppet.js
+               1 File(s)          7,573 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\python
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            14,924 python.js
+               1 File(s)         14,924 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\q
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             6,594 q.js
+               1 File(s)          6,594 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\r
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             6,738 r.js
+               1 File(s)          6,738 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\rpm
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,772 rpm.js
+               1 File(s)          3,772 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\rst
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            17,548 rst.js
+               1 File(s)         17,548 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\ruby
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            10,709 ruby.js
+               1 File(s)         10,709 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\rust
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,098 rust.js
+               1 File(s)          3,098 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\sas
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            15,456 sas.js
+               1 File(s)         15,456 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\sass
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            11,617 sass.js
+               1 File(s)         11,617 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\scheme
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            15,264 scheme.js
+               1 File(s)         15,264 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\shell
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             5,381 shell.js
+               1 File(s)          5,381 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\sieve
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,286 sieve.js
+               1 File(s)          4,286 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\slim
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            18,027 slim.js
+               1 File(s)         18,027 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\smalltalk
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,544 smalltalk.js
+               1 File(s)          4,544 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\smarty
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             6,841 smarty.js
+               1 File(s)          6,841 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\solr
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,673 solr.js
+               1 File(s)          2,673 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\soy
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            23,020 soy.js
+               1 File(s)         23,020 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\sparql
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             6,920 sparql.js
+               1 File(s)          6,920 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\spreadsheet
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,140 spreadsheet.js
+               1 File(s)          3,140 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\sql
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            51,017 sql.js
+               1 File(s)         51,017 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\stex
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,796 stex.js
+               1 File(s)          7,796 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\stylus
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            42,571 stylus.js
+               1 File(s)         42,571 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\swift
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,522 swift.js
+               1 File(s)          7,522 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\tcl
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,945 tcl.js
+               1 File(s)          4,945 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\textile
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            13,836 textile.js
+               1 File(s)         13,836 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\tiddlywiki
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM               220 tiddlywiki.css
+02/08/2022  02:03 AM             8,510 tiddlywiki.js
+               2 File(s)          8,730 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\tiki
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM               439 tiki.css
+02/08/2022  02:03 AM             8,463 tiki.js
+               2 File(s)          8,902 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\toml
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,898 toml.js
+               1 File(s)          2,898 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\tornado
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,497 tornado.js
+               1 File(s)          2,497 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\troff
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,393 troff.js
+               1 File(s)          2,393 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\ttcn
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            10,156 ttcn.js
+               1 File(s)         10,156 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\ttcn-cfg
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,858 ttcn-cfg.js
+               1 File(s)          7,858 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\turtle
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,850 turtle.js
+               1 File(s)          4,850 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\twig
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,566 twig.js
+               1 File(s)          4,566 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\vb
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             9,837 vb.js
+               1 File(s)          9,837 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\vbscript
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            13,796 vbscript.js
+               1 File(s)         13,796 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\velocity
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,129 velocity.js
+               1 File(s)          7,129 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\verilog
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            29,784 verilog.js
+               1 File(s)         29,784 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\vhdl
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             6,705 vhdl.js
+               1 File(s)          6,705 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\vue
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,885 vue.js
+               1 File(s)          2,885 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\wast
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,805 wast.js
+               1 File(s)          4,805 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\webidl
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             5,785 webidl.js
+               1 File(s)          5,785 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\xml
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            13,351 xml.js
+               1 File(s)         13,351 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\xquery
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            15,753 xquery.js
+               1 File(s)         15,753 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\yacas
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             5,427 yacas.js
+               1 File(s)          5,427 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\yaml
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,733 yaml.js
+               1 File(s)          3,733 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\yaml-frontmatter
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,507 yaml-frontmatter.js
+               1 File(s)          2,507 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\mode\z80
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,578 z80.js
+               1 File(s)          3,578 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\codemirror\theme
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             1,987 3024-day.css
+02/08/2022  02:03 AM             2,076 3024-night.css
+02/08/2022  02:03 AM             7,702 abbott.css
+02/08/2022  02:03 AM             1,969 abcdef.css
+02/08/2022  02:03 AM               103 ambiance-mobile.css
+02/08/2022  02:03 AM            26,493 ambiance.css
+02/08/2022  02:03 AM             2,421 ayu-dark.css
+02/08/2022  02:03 AM             2,538 ayu-mirage.css
+02/08/2022  02:03 AM             2,292 base16-dark.css
+02/08/2022  02:03 AM             2,124 base16-light.css
+02/08/2022  02:03 AM             1,413 bespin.css
+02/08/2022  02:03 AM             1,931 blackboard.css
+02/08/2022  02:03 AM             1,726 cobalt.css
+02/08/2022  02:03 AM             1,677 colorforth.css
+02/08/2022  02:03 AM             2,686 darcula.css
+02/08/2022  02:03 AM             2,042 dracula.css
+02/08/2022  02:03 AM             2,614 duotone-dark.css
+02/08/2022  02:03 AM             2,719 duotone-light.css
+02/08/2022  02:03 AM             1,187 eclipse.css
+02/08/2022  02:03 AM               781 elegant.css
+02/08/2022  02:03 AM             2,286 erlang-dark.css
+02/08/2022  02:03 AM             1,918 gruvbox-dark.css
+02/08/2022  02:03 AM             1,469 hopscotch.css
+02/08/2022  02:03 AM             2,515 icecoder.css
+02/08/2022  02:03 AM             1,672 idea.css
+02/08/2022  02:03 AM             1,442 isotope.css
+02/08/2022  02:03 AM               517 juejin.css
+02/08/2022  02:03 AM             2,637 lesser-dark.css
+02/08/2022  02:03 AM             3,991 liquibyte.css
+02/08/2022  02:03 AM             1,914 lucario.css
+02/08/2022  02:03 AM             2,607 material-darker.css
+02/08/2022  02:03 AM             2,767 material-ocean.css
+02/08/2022  02:03 AM             2,923 material-palenight.css
+02/08/2022  02:03 AM             2,533 material.css
+02/08/2022  02:03 AM             2,112 mbo.css
+02/08/2022  02:03 AM             5,196 mdn-like.css
+02/08/2022  02:03 AM             1,856 midnight.css
+02/08/2022  02:03 AM             2,179 monokai.css
+02/08/2022  02:03 AM             2,369 moxer.css
+02/08/2022  02:03 AM               688 neat.css
+02/08/2022  02:03 AM               947 neo.css
+02/08/2022  02:03 AM             1,746 night.css
+02/08/2022  02:03 AM             2,088 nord.css
+02/08/2022  02:03 AM             2,440 oceanic-next.css
+02/08/2022  02:03 AM             1,804 panda-syntax.css
+02/08/2022  02:03 AM             2,078 paraiso-dark.css
+02/08/2022  02:03 AM             2,078 paraiso-light.css
+02/08/2022  02:03 AM             2,485 pastel-on-dark.css
+02/08/2022  02:03 AM             1,514 railscasts.css
+02/08/2022  02:03 AM             1,801 rubyblue.css
+02/08/2022  02:03 AM             2,009 seti.css
+02/08/2022  02:03 AM             2,440 shadowfox.css
+02/08/2022  02:03 AM             5,337 solarized.css
+02/08/2022  02:03 AM               751 ssms.css
+02/08/2022  02:03 AM             1,940 the-matrix.css
+02/08/2022  02:03 AM             1,769 tomorrow-night-bright.css
+02/08/2022  02:03 AM             2,439 tomorrow-night-eighties.css
+02/08/2022  02:03 AM             2,440 ttcn.css
+02/08/2022  02:03 AM             2,164 twilight.css
+02/08/2022  02:03 AM             2,142 vibrant-ink.css
+02/08/2022  02:03 AM             3,033 xq-dark.css
+02/08/2022  02:03 AM             2,255 xq-light.css
+02/08/2022  02:03 AM             1,884 yeti.css
+02/08/2022  02:03 AM             3,075 yonce.css
+02/08/2022  02:03 AM             2,001 zenburn.css
+              65 File(s)        168,732 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/13/2026  07:34 PM            19,363 dataTables.bootstrap4.min.css
+07/13/2026  07:33 PM             4,520 dataTables.bootstrap4.min.js
+02/08/2022  02:03 AM           448,232 jquery.dataTables.js
+02/08/2022  02:03 AM            87,956 jquery.dataTables.min.js
+               4 File(s)        560,071 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-autofill
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-autofill\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,073 autoFill.bootstrap4.css
+02/08/2022  02:03 AM             1,780 autoFill.bootstrap4.min.css
+               2 File(s)          3,853 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-autofill\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM               942 autoFill.bootstrap4.js
+02/08/2022  02:03 AM               597 autoFill.bootstrap4.min.js
+02/08/2022  02:03 AM            30,468 dataTables.autoFill.js
+02/08/2022  02:03 AM            15,615 dataTables.autoFill.min.js
+               4 File(s)         47,622 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-bs4
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-bs4\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             8,428 dataTables.bootstrap4.css
+02/08/2022  02:03 AM             7,496 dataTables.bootstrap4.min.css
+               2 File(s)         15,924 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-bs4\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,706 dataTables.bootstrap4.js
+02/08/2022  02:03 AM             4,520 dataTables.bootstrap4.min.js
+               2 File(s)          9,226 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-buttons
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-buttons\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            10,415 buttons.bootstrap4.css
+02/08/2022  02:03 AM             9,000 buttons.bootstrap4.min.css
+               2 File(s)         19,415 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-buttons\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,041 buttons.bootstrap4.js
+02/08/2022  02:03 AM             1,443 buttons.bootstrap4.min.js
+02/08/2022  02:03 AM             6,131 buttons.colVis.js
+02/08/2022  02:03 AM             3,198 buttons.colVis.min.js
+02/08/2022  02:03 AM            45,617 buttons.flash.js
+02/08/2022  02:03 AM            25,634 buttons.flash.min.js
+02/08/2022  02:03 AM            44,471 buttons.html5.js
+02/08/2022  02:03 AM            25,103 buttons.html5.min.js
+02/08/2022  02:03 AM             5,333 buttons.print.js
+02/08/2022  02:03 AM             2,514 buttons.print.min.js
+02/08/2022  02:03 AM            60,730 dataTables.buttons.js
+02/08/2022  02:03 AM            25,183 dataTables.buttons.min.js
+              12 File(s)        247,398 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-colreorder
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-colreorder\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM               213 colReorder.bootstrap4.css
+02/08/2022  02:03 AM               181 colReorder.bootstrap4.min.css
+               2 File(s)            394 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-colreorder\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM               849 colReorder.bootstrap4.js
+02/08/2022  02:03 AM               554 colReorder.bootstrap4.min.js
+02/08/2022  02:03 AM            39,373 dataTables.colReorder.js
+02/08/2022  02:03 AM            13,213 dataTables.colReorder.min.js
+               4 File(s)         53,989 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-fixedcolumns
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-fixedcolumns\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             1,237 fixedColumns.bootstrap4.css
+02/08/2022  02:03 AM             1,095 fixedColumns.bootstrap4.min.css
+               2 File(s)          2,332 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-fixedcolumns\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            24,762 dataTables.fixedColumns.js
+02/08/2022  02:03 AM             7,897 dataTables.fixedColumns.min.js
+02/08/2022  02:03 AM             1,388 fixedColumns.bootstrap4.js
+02/08/2022  02:03 AM               531 fixedColumns.bootstrap4.min.js
+               4 File(s)         34,578 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-fixedheader
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-fixedheader\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM               308 fixedHeader.bootstrap4.css
+02/08/2022  02:03 AM               265 fixedHeader.bootstrap4.min.css
+               2 File(s)            573 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-fixedheader\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            29,068 dataTables.fixedHeader.js
+02/08/2022  02:03 AM            14,308 dataTables.fixedHeader.min.js
+02/08/2022  02:03 AM               853 fixedHeader.bootstrap4.js
+02/08/2022  02:03 AM               558 fixedHeader.bootstrap4.min.js
+               4 File(s)         44,787 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-keytable
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-keytable\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM               253 keyTable.bootstrap4.css
+02/08/2022  02:03 AM               235 keyTable.bootstrap4.min.css
+               2 File(s)            488 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-keytable\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            31,665 dataTables.keyTable.js
+02/08/2022  02:03 AM            15,797 dataTables.keyTable.min.js
+02/08/2022  02:03 AM               841 keyTable.bootstrap4.js
+02/08/2022  02:03 AM               546 keyTable.bootstrap4.min.js
+               4 File(s)         48,849 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-responsive
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-responsive\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             5,091 responsive.bootstrap4.css
+02/08/2022  02:03 AM             4,301 responsive.bootstrap4.min.css
+               2 File(s)          9,392 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-responsive\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            40,599 dataTables.responsive.js
+02/08/2022  02:03 AM            16,849 dataTables.responsive.min.js
+02/08/2022  02:03 AM             1,997 responsive.bootstrap4.js
+02/08/2022  02:03 AM             3,661 responsive.bootstrap4.min.js
+               4 File(s)         63,106 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-rowgroup
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-rowgroup\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM               904 rowGroup.bootstrap4.css
+02/08/2022  02:03 AM               804 rowGroup.bootstrap4.min.css
+               2 File(s)          1,708 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-rowgroup\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            10,539 dataTables.rowGroup.js
+02/08/2022  02:03 AM             3,970 dataTables.rowGroup.min.js
+02/08/2022  02:03 AM               841 rowGroup.bootstrap4.js
+02/08/2022  02:03 AM               546 rowGroup.bootstrap4.min.js
+               4 File(s)         15,896 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-rowreorder
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-rowreorder\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM               380 rowReorder.bootstrap4.css
+02/08/2022  02:03 AM               317 rowReorder.bootstrap4.min.css
+               2 File(s)            697 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-rowreorder\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            21,309 dataTables.rowReorder.js
+02/08/2022  02:03 AM             7,310 dataTables.rowReorder.min.js
+02/08/2022  02:03 AM               849 rowReorder.bootstrap4.js
+02/08/2022  02:03 AM               550 rowReorder.bootstrap4.min.js
+               4 File(s)         30,018 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-scroller
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-scroller\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM               744 scroller.bootstrap4.css
+02/08/2022  02:03 AM               641 scroller.bootstrap4.min.css
+               2 File(s)          1,385 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-scroller\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            38,854 dataTables.scroller.js
+02/08/2022  02:03 AM            15,277 dataTables.scroller.min.js
+02/08/2022  02:03 AM               841 scroller.bootstrap4.js
+02/08/2022  02:03 AM               546 scroller.bootstrap4.min.js
+               4 File(s)         55,518 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-searchbuilder
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-searchbuilder\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,777 searchBuilder.bootstrap4.css
+02/08/2022  02:03 AM             4,316 searchBuilder.bootstrap4.min.css
+               2 File(s)          9,093 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-searchbuilder\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM           173,680 dataTables.searchBuilder.js
+02/08/2022  02:03 AM            72,025 dataTables.searchBuilder.min.js
+02/08/2022  02:03 AM             1,656 searchBuilder.bootstrap4.js
+02/08/2022  02:03 AM               886 searchBuilder.bootstrap4.min.js
+               4 File(s)        248,247 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-searchpanes
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-searchpanes\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            11,583 searchPanes.bootstrap4.css
+02/08/2022  02:03 AM            10,670 searchPanes.bootstrap4.min.css
+               2 File(s)         22,253 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-searchpanes\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM           157,447 dataTables.searchPanes.js
+02/08/2022  02:03 AM            63,394 dataTables.searchPanes.min.js
+02/08/2022  02:03 AM             2,182 searchPanes.bootstrap4.js
+02/08/2022  02:03 AM             1,270 searchPanes.bootstrap4.min.js
+               4 File(s)        224,293 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-select
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-select\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             4,927 select.bootstrap4.css
+02/08/2022  02:03 AM             4,431 select.bootstrap4.min.css
+               2 File(s)          9,358 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\datatables-select\js
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            34,204 dataTables.select.js
+02/08/2022  02:03 AM            13,543 dataTables.select.min.js
+02/08/2022  02:03 AM               833 select.bootstrap4.js
+02/08/2022  02:03 AM               538 select.bootstrap4.min.js
+               4 File(s)         49,118 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\daterangepicker
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             8,069 daterangepicker.css
+02/08/2022  02:03 AM            67,842 daterangepicker.js
+               2 File(s)         75,911 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\dropzone
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM               889 basic.css
+02/08/2022  02:03 AM           341,176 dropzone-amd-module.js
+02/08/2022  02:03 AM            11,789 dropzone.css
+02/08/2022  02:03 AM           341,176 dropzone.js
+02/08/2022  02:03 AM           179,451 dropzone.js.map
+07/18/2026  06:33 PM    <DIR>          min
+               5 File(s)        874,481 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\dropzone\min
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM               749 basic.css
+02/08/2022  02:03 AM               749 basic.min.css
+02/08/2022  02:03 AM           114,702 dropzone-amd-module.min.js
+02/08/2022  02:03 AM             9,830 dropzone.css
+02/08/2022  02:03 AM             9,830 dropzone.min.css
+02/08/2022  02:03 AM           114,702 dropzone.min.js
+               6 File(s)        250,562 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\ekko-lightbox
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,143 ekko-lightbox.css
+02/08/2022  02:03 AM            24,945 ekko-lightbox.js
+02/08/2022  02:03 AM            44,911 ekko-lightbox.js.map
+02/08/2022  02:03 AM            14,689 ekko-lightbox.min.js
+02/08/2022  02:03 AM            15,047 ekko-lightbox.min.js.map
+               5 File(s)        106,735 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\fastclick
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            25,965 fastclick.js
+               1 File(s)         25,965 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\filterizr
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            48,794 filterizr.min.js
+02/08/2022  02:03 AM            49,179 jquery.filterizr.min.js
+02/08/2022  02:03 AM            48,634 vanilla.filterizr.min.js
+               3 File(s)        146,607 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\flag-icon-css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          flags
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\flag-icon-css\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            38,152 flag-icon.css
+02/08/2022  02:03 AM            33,961 flag-icon.min.css
+02/08/2022  02:03 AM            39,174 flag-icons.css
+02/08/2022  02:03 AM            34,870 flag-icons.min.css
+               4 File(s)        146,157 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\flag-icon-css\flags
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          1x1
+07/18/2026  06:33 PM    <DIR>          4x3
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\flag-icon-css\flags\1x1
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            33,297 ac.svg
+02/08/2022  02:03 AM            32,642 ad.svg
+02/08/2022  02:03 AM               259 ae.svg
+02/08/2022  02:03 AM            21,103 af.svg
+02/08/2022  02:03 AM               763 ag.svg
+02/08/2022  02:03 AM            48,183 ai.svg
+02/08/2022  02:03 AM             3,217 al.svg
+02/08/2022  02:03 AM               228 am.svg
+02/08/2022  02:03 AM             1,596 ao.svg
+02/08/2022  02:03 AM             2,950 aq.svg
+02/08/2022  02:03 AM             3,497 ar.svg
+02/08/2022  02:03 AM             7,828 as.svg
+02/08/2022  02:03 AM               239 at.svg
+02/08/2022  02:03 AM             1,478 au.svg
+02/08/2022  02:03 AM            12,079 aw.svg
+02/08/2022  02:03 AM               544 ax.svg
+02/08/2022  02:03 AM               495 az.svg
+02/08/2022  02:03 AM             1,244 ba.svg
+02/08/2022  02:03 AM               610 bb.svg
+02/08/2022  02:03 AM               189 bd.svg
+02/08/2022  02:03 AM               287 be.svg
+02/08/2022  02:03 AM               379 bf.svg
+02/08/2022  02:03 AM               291 bg.svg
+02/08/2022  02:03 AM               538 bh.svg
+02/08/2022  02:03 AM             1,054 bi.svg
+02/08/2022  02:03 AM               502 bj.svg
+02/08/2022  02:03 AM               289 bl.svg
+02/08/2022  02:03 AM            24,884 bm.svg
+02/08/2022  02:03 AM            14,501 bn.svg
+02/08/2022  02:03 AM           119,266 bo.svg
+02/08/2022  02:03 AM               225 bq.svg
+02/08/2022  02:03 AM             7,786 br.svg
+02/08/2022  02:03 AM               571 bs.svg
+02/08/2022  02:03 AM            25,135 bt.svg
+02/08/2022  02:03 AM               585 bv.svg
+02/08/2022  02:03 AM               251 bw.svg
+02/08/2022  02:03 AM             6,089 by.svg
+02/08/2022  02:03 AM            47,057 bz.svg
+02/08/2022  02:03 AM               705 ca.svg
+02/08/2022  02:03 AM             3,086 cc.svg
+02/08/2022  02:03 AM               510 cd.svg
+02/08/2022  02:03 AM               635 cf.svg
+02/08/2022  02:03 AM               472 cg.svg
+02/08/2022  02:03 AM               292 ch.svg
+02/08/2022  02:03 AM               280 ci.svg
+02/08/2022  02:03 AM             2,006 ck.svg
+02/08/2022  02:03 AM               576 cl.svg
+02/08/2022  02:03 AM               820 cm.svg
+02/08/2022  02:03 AM               739 cn.svg
+02/08/2022  02:03 AM               286 co.svg
+02/08/2022  02:03 AM               289 cp.svg
+02/08/2022  02:03 AM               290 cr.svg
+02/08/2022  02:03 AM               576 cu.svg
+02/08/2022  02:03 AM             1,360 cv.svg
+02/08/2022  02:03 AM               685 cw.svg
+02/08/2022  02:03 AM             2,500 cx.svg
+02/08/2022  02:03 AM             6,020 cy.svg
+02/08/2022  02:03 AM               226 cz.svg
+02/08/2022  02:03 AM               218 de.svg
+02/08/2022  02:03 AM            27,466 dg.svg
+02/08/2022  02:03 AM               587 dj.svg
+02/08/2022  02:03 AM               232 dk.svg
+02/08/2022  02:03 AM            16,447 dm.svg
+02/08/2022  02:03 AM           386,428 do.svg
+02/08/2022  02:03 AM               306 dz.svg
+02/08/2022  02:03 AM            93,762 ea.svg
+02/08/2022  02:03 AM            29,901 ec.svg
+02/08/2022  02:03 AM               349 ee.svg
+02/08/2022  02:03 AM             9,964 eg.svg
+02/08/2022  02:03 AM             1,040 eh.svg
+02/08/2022  02:03 AM             3,391 er.svg
+02/08/2022  02:03 AM               257 es-ca.svg
+02/08/2022  02:03 AM               254 es-ct.svg
+02/08/2022  02:03 AM            28,693 es-ga.svg
+02/08/2022  02:03 AM            93,762 es.svg
+02/08/2022  02:03 AM             1,225 et.svg
+02/08/2022  02:03 AM             1,246 eu.svg
+02/08/2022  02:03 AM               237 fi.svg
+02/08/2022  02:03 AM            27,618 fj.svg
+02/08/2022  02:03 AM            31,960 fk.svg
+02/08/2022  02:03 AM               761 fm.svg
+02/08/2022  02:03 AM               537 fo.svg
+02/08/2022  02:03 AM               289 fr.svg
+02/08/2022  02:03 AM               275 ga.svg
+02/08/2022  02:03 AM               229 gb-eng.svg
+02/08/2022  02:03 AM            26,851 gb-nir.svg
+02/08/2022  02:03 AM               236 gb-sct.svg
+02/08/2022  02:03 AM             9,070 gb-wls.svg
+02/08/2022  02:03 AM               538 gb.svg
+02/08/2022  02:03 AM             1,828 gd.svg
+02/08/2022  02:03 AM             1,538 ge.svg
+02/08/2022  02:03 AM               289 gf.svg
+02/08/2022  02:03 AM               622 gg.svg
+02/08/2022  02:03 AM               293 gh.svg
+02/08/2022  02:03 AM             2,938 gi.svg
+02/08/2022  02:03 AM               237 gl.svg
+02/08/2022  02:03 AM               379 gm.svg
+02/08/2022  02:03 AM               292 gn.svg
+02/08/2022  02:03 AM               289 gp.svg
+02/08/2022  02:03 AM             5,261 gq.svg
+02/08/2022  02:03 AM             1,082 gr.svg
+02/08/2022  02:03 AM            45,919 gs.svg
+02/08/2022  02:03 AM            37,770 gt.svg
+02/08/2022  02:03 AM             4,627 gu.svg
+02/08/2022  02:03 AM               886 gw.svg
+02/08/2022  02:03 AM               478 gy.svg
+02/08/2022  02:03 AM             3,552 hk.svg
+02/08/2022  02:03 AM             1,478 hm.svg
+02/08/2022  02:03 AM             1,112 hn.svg
+02/08/2022  02:03 AM            41,739 hr.svg
+02/08/2022  02:03 AM            15,119 ht.svg
+02/08/2022  02:03 AM               273 hu.svg
+02/08/2022  02:03 AM               286 ic.svg
+02/08/2022  02:03 AM               236 id.svg
+02/08/2022  02:03 AM               289 ie.svg
+02/08/2022  02:03 AM               850 il.svg
+02/08/2022  02:03 AM            10,247 im.svg
+02/08/2022  02:03 AM             1,084 in.svg
+02/08/2022  02:03 AM            27,466 io.svg
+02/08/2022  02:03 AM             1,478 iq.svg
+02/08/2022  02:03 AM            15,363 ir.svg
+02/08/2022  02:03 AM               529 is.svg
+02/08/2022  02:03 AM               289 it.svg
+02/08/2022  02:03 AM            10,996 je.svg
+02/08/2022  02:03 AM               386 jm.svg
+02/08/2022  02:03 AM               694 jo.svg
+02/08/2022  02:03 AM               487 jp.svg
+02/08/2022  02:03 AM             1,489 ke.svg
+02/08/2022  02:03 AM             3,337 kg.svg
+02/08/2022  02:03 AM             7,272 kh.svg
+02/08/2022  02:03 AM             5,945 ki.svg
+02/08/2022  02:03 AM             1,040 km.svg
+02/08/2022  02:03 AM               817 kn.svg
+02/08/2022  02:03 AM               854 kp.svg
+02/08/2022  02:03 AM             1,727 kr.svg
+02/08/2022  02:03 AM               510 kw.svg
+02/08/2022  02:03 AM            29,717 ky.svg
+02/08/2022  02:03 AM            11,419 kz.svg
+02/08/2022  02:03 AM               507 la.svg
+02/08/2022  02:03 AM             2,753 lb.svg
+02/08/2022  02:03 AM               367 lc.svg
+02/08/2022  02:03 AM             8,313 li.svg
+02/08/2022  02:03 AM            11,335 lk.svg
+02/08/2022  02:03 AM               696 lr.svg
+02/08/2022  02:03 AM             1,236 ls.svg
+02/08/2022  02:03 AM               439 lt.svg
+02/08/2022  02:03 AM               229 lu.svg
+02/08/2022  02:03 AM               234 lv.svg
+02/08/2022  02:03 AM               533 ly.svg
+02/08/2022  02:03 AM               246 ma.svg
+02/08/2022  02:03 AM               234 mc.svg
+02/08/2022  02:03 AM            11,357 md.svg
+02/08/2022  02:03 AM            63,860 me.svg
+02/08/2022  02:03 AM               289 mf.svg
+02/08/2022  02:03 AM               299 mg.svg
+02/08/2022  02:03 AM               759 mh.svg
+02/08/2022  02:03 AM               407 mk.svg
+02/08/2022  02:03 AM               276 ml.svg
+02/08/2022  02:03 AM               862 mm.svg
+02/08/2022  02:03 AM             1,256 mn.svg
+02/08/2022  02:03 AM             1,544 mo.svg
+02/08/2022  02:03 AM            23,644 mp.svg
+02/08/2022  02:03 AM               289 mq.svg
+02/08/2022  02:03 AM               431 mr.svg
+02/08/2022  02:03 AM            12,148 ms.svg
+02/08/2022  02:03 AM            10,502 mt.svg
+02/08/2022  02:03 AM               316 mu.svg
+02/08/2022  02:03 AM               304 mv.svg
+02/08/2022  02:03 AM             3,894 mw.svg
+02/08/2022  02:03 AM            90,900 mx.svg
+02/08/2022  02:03 AM             1,399 my.svg
+02/08/2022  02:03 AM             2,601 mz.svg
+02/08/2022  02:03 AM               979 na.svg
+02/08/2022  02:03 AM             1,408 nc.svg
+02/08/2022  02:03 AM               279 ne.svg
+02/08/2022  02:03 AM             5,584 nf.svg
+02/08/2022  02:03 AM               257 ng.svg
+02/08/2022  02:03 AM            18,597 ni.svg
+02/08/2022  02:03 AM               225 nl.svg
+02/08/2022  02:03 AM               318 no.svg
+02/08/2022  02:03 AM             1,203 np.svg
+02/08/2022  02:03 AM               670 nr.svg
+02/08/2022  02:03 AM             1,755 nu.svg
+02/08/2022  02:03 AM             2,883 nz.svg
+02/08/2022  02:03 AM            22,668 om.svg
+02/08/2022  02:03 AM               661 pa.svg
+02/08/2022  02:03 AM            73,493 pe.svg
+02/08/2022  02:03 AM             4,225 pf.svg
+02/08/2022  02:03 AM             2,097 pg.svg
+02/08/2022  02:03 AM             1,518 ph.svg
+02/08/2022  02:03 AM               693 pk.svg
+02/08/2022  02:03 AM               219 pl.svg
+02/08/2022  02:03 AM               289 pm.svg
+02/08/2022  02:03 AM            18,747 pn.svg
+02/08/2022  02:03 AM               621 pr.svg
+02/08/2022  02:03 AM               544 ps.svg
+02/08/2022  02:03 AM             8,742 pt.svg
+02/08/2022  02:03 AM               512 pw.svg
+02/08/2022  02:03 AM            17,406 py.svg
+02/08/2022  02:03 AM               353 qa.svg
+02/08/2022  02:03 AM               289 re.svg
+02/08/2022  02:03 AM               302 ro.svg
+02/08/2022  02:03 AM           187,096 rs.svg
+02/08/2022  02:03 AM               287 ru.svg
+02/08/2022  02:03 AM               745 rw.svg
+02/08/2022  02:03 AM            10,227 sa.svg
+02/08/2022  02:03 AM               955 sb.svg
+02/08/2022  02:03 AM               573 sc.svg
+02/08/2022  02:03 AM               496 sd.svg
+02/08/2022  02:03 AM               236 se.svg
+02/08/2022  02:03 AM               950 sg.svg
+02/08/2022  02:03 AM            33,297 sh.svg
+02/08/2022  02:03 AM             2,073 si.svg
+02/08/2022  02:03 AM               318 sj.svg
+02/08/2022  02:03 AM             1,175 sk.svg
+02/08/2022  02:03 AM               441 sl.svg
+02/08/2022  02:03 AM            15,869 sm.svg
+02/08/2022  02:03 AM               411 sn.svg
+02/08/2022  02:03 AM               500 so.svg
+02/08/2022  02:03 AM               317 sr.svg
+02/08/2022  02:03 AM               394 ss.svg
+02/08/2022  02:03 AM               917 st.svg
+02/08/2022  02:03 AM            83,762 sv.svg
+02/08/2022  02:03 AM            13,080 sx.svg
+02/08/2022  02:03 AM               574 sy.svg
+02/08/2022  02:03 AM             6,701 sz.svg
+02/08/2022  02:03 AM            33,297 ta.svg
+02/08/2022  02:03 AM             7,490 tc.svg
+02/08/2022  02:03 AM               276 td.svg
+02/08/2022  02:03 AM             1,193 tf.svg
+02/08/2022  02:03 AM               736 tg.svg
+02/08/2022  02:03 AM               285 th.svg
+02/08/2022  02:03 AM             1,781 tj.svg
+02/08/2022  02:03 AM               772 tk.svg
+02/08/2022  02:03 AM               579 tl.svg
+02/08/2022  02:03 AM            31,531 tm.svg
+02/08/2022  02:03 AM               743 tn.svg
+02/08/2022  02:03 AM               358 to.svg
+02/08/2022  02:03 AM               571 tr.svg
+02/08/2022  02:03 AM               317 tt.svg
+02/08/2022  02:03 AM             1,712 tv.svg
+02/08/2022  02:03 AM             2,506 tw.svg
+02/08/2022  02:03 AM               605 tz.svg
+02/08/2022  02:03 AM               235 ua.svg
+02/08/2022  02:03 AM             4,034 ug.svg
+02/08/2022  02:03 AM             3,975 um.svg
+02/08/2022  02:03 AM            20,404 un.svg
+02/08/2022  02:03 AM             3,918 us.svg
+02/08/2022  02:03 AM             1,712 uy.svg
+02/08/2022  02:03 AM             1,450 uz.svg
+02/08/2022  02:03 AM            90,799 va.svg
+02/08/2022  02:03 AM               493 vc.svg
+02/08/2022  02:03 AM             1,184 ve.svg
+02/08/2022  02:03 AM            15,431 vg.svg
+02/08/2022  02:03 AM             8,702 vi.svg
+02/08/2022  02:03 AM               500 vn.svg
+02/08/2022  02:03 AM             3,738 vu.svg
+02/08/2022  02:03 AM               289 wf.svg
+02/08/2022  02:03 AM               699 ws.svg
+02/08/2022  02:03 AM             8,962 xk.svg
+02/08/2022  02:03 AM               554 xx.svg
+02/08/2022  02:03 AM               272 ye.svg
+02/08/2022  02:03 AM               289 yt.svg
+02/08/2022  02:03 AM               875 za.svg
+02/08/2022  02:03 AM             5,421 zm.svg
+02/08/2022  02:03 AM             6,762 zw.svg
+             266 File(s)      2,610,261 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\flag-icon-css\flags\4x3
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            33,463 ac.svg
+02/08/2022  02:03 AM            33,857 ad.svg
+02/08/2022  02:03 AM               251 ae.svg
+02/08/2022  02:03 AM            21,237 af.svg
+02/08/2022  02:03 AM               746 ag.svg
+02/08/2022  02:03 AM            48,243 ai.svg
+02/08/2022  02:03 AM             3,215 al.svg
+02/08/2022  02:03 AM               220 am.svg
+02/08/2022  02:03 AM             1,596 ao.svg
+02/08/2022  02:03 AM             2,823 aq.svg
+02/08/2022  02:03 AM             3,424 ar.svg
+02/08/2022  02:03 AM             8,072 as.svg
+02/08/2022  02:03 AM               237 at.svg
+02/08/2022  02:03 AM             1,542 au.svg
+02/08/2022  02:03 AM             9,945 aw.svg
+02/08/2022  02:03 AM               556 ax.svg
+02/08/2022  02:03 AM               509 az.svg
+02/08/2022  02:03 AM             1,306 ba.svg
+02/08/2022  02:03 AM               607 bb.svg
+02/08/2022  02:03 AM               187 bd.svg
+02/08/2022  02:03 AM               287 be.svg
+02/08/2022  02:03 AM               353 bf.svg
+02/08/2022  02:03 AM               283 bg.svg
+02/08/2022  02:03 AM               514 bh.svg
+02/08/2022  02:03 AM             1,079 bi.svg
+02/08/2022  02:03 AM               499 bj.svg
+02/08/2022  02:03 AM               289 bl.svg
+02/08/2022  02:03 AM            24,928 bm.svg
+02/08/2022  02:03 AM            14,362 bn.svg
+02/08/2022  02:03 AM           117,629 bo.svg
+02/08/2022  02:03 AM               221 bq.svg
+02/08/2022  02:03 AM             8,197 br.svg
+02/08/2022  02:03 AM               549 bs.svg
+02/08/2022  02:03 AM            25,314 bt.svg
+02/08/2022  02:03 AM               582 bv.svg
+02/08/2022  02:03 AM               249 bw.svg
+02/08/2022  02:03 AM             5,959 by.svg
+02/08/2022  02:03 AM            46,796 bz.svg
+02/08/2022  02:03 AM               724 ca.svg
+02/08/2022  02:03 AM             3,132 cc.svg
+02/08/2022  02:03 AM               346 cd.svg
+02/08/2022  02:03 AM               687 cf.svg
+02/08/2022  02:03 AM               484 cg.svg
+02/08/2022  02:03 AM               294 ch.svg
+02/08/2022  02:03 AM               277 ci.svg
+02/08/2022  02:03 AM             2,084 ck.svg
+02/08/2022  02:03 AM               560 cl.svg
+02/08/2022  02:03 AM               820 cm.svg
+02/08/2022  02:03 AM               798 cn.svg
+02/08/2022  02:03 AM               286 co.svg
+02/08/2022  02:03 AM               289 cp.svg
+02/08/2022  02:03 AM               290 cr.svg
+02/08/2022  02:03 AM               619 cu.svg
+02/08/2022  02:03 AM             1,412 cv.svg
+02/08/2022  02:03 AM               678 cw.svg
+02/08/2022  02:03 AM             2,461 cx.svg
+02/08/2022  02:03 AM             5,926 cy.svg
+02/08/2022  02:03 AM               225 cz.svg
+02/08/2022  02:03 AM               210 de.svg
+02/08/2022  02:03 AM            27,444 dg.svg
+02/08/2022  02:03 AM               588 dj.svg
+02/08/2022  02:03 AM               236 dk.svg
+02/08/2022  02:03 AM            15,959 dm.svg
+02/08/2022  02:03 AM           388,865 do.svg
+02/08/2022  02:03 AM               294 dz.svg
+02/08/2022  02:03 AM            91,908 ea.svg
+02/08/2022  02:03 AM            29,345 ec.svg
+02/08/2022  02:03 AM               318 ee.svg
+02/08/2022  02:03 AM             9,950 eg.svg
+02/08/2022  02:03 AM             1,156 eh.svg
+02/08/2022  02:03 AM             3,199 er.svg
+02/08/2022  02:03 AM               258 es-ca.svg
+02/08/2022  02:03 AM               255 es-ct.svg
+02/08/2022  02:03 AM            28,690 es-ga.svg
+02/08/2022  02:03 AM            91,908 es.svg
+02/08/2022  02:03 AM             1,226 et.svg
+02/08/2022  02:03 AM             1,245 eu.svg
+02/08/2022  02:03 AM               234 fi.svg
+02/08/2022  02:03 AM            27,340 fj.svg
+02/08/2022  02:03 AM            32,133 fk.svg
+02/08/2022  02:03 AM               772 fm.svg
+02/08/2022  02:03 AM               567 fo.svg
+02/08/2022  02:03 AM               289 fr.svg
+02/08/2022  02:03 AM               271 ga.svg
+02/08/2022  02:03 AM               239 gb-eng.svg
+02/08/2022  02:03 AM            25,340 gb-nir.svg
+02/08/2022  02:03 AM               228 gb-sct.svg
+02/08/2022  02:03 AM             9,178 gb-wls.svg
+02/08/2022  02:03 AM               535 gb.svg
+02/08/2022  02:03 AM             1,684 gd.svg
+02/08/2022  02:03 AM             1,394 ge.svg
+02/08/2022  02:03 AM               289 gf.svg
+02/08/2022  02:03 AM               592 gg.svg
+02/08/2022  02:03 AM               278 gh.svg
+02/08/2022  02:03 AM             2,946 gi.svg
+02/08/2022  02:03 AM               223 gl.svg
+02/08/2022  02:03 AM               543 gm.svg
+02/08/2022  02:03 AM               292 gn.svg
+02/08/2022  02:03 AM               289 gp.svg
+02/08/2022  02:03 AM             5,170 gq.svg
+02/08/2022  02:03 AM             1,093 gr.svg
+02/08/2022  02:03 AM            46,429 gs.svg
+02/08/2022  02:03 AM            37,770 gt.svg
+02/08/2022  02:03 AM             4,851 gu.svg
+02/08/2022  02:03 AM               810 gw.svg
+02/08/2022  02:03 AM               485 gy.svg
+02/08/2022  02:03 AM             3,501 hk.svg
+02/08/2022  02:03 AM             1,542 hm.svg
+02/08/2022  02:03 AM             1,109 hn.svg
+02/08/2022  02:03 AM            41,549 hr.svg
+02/08/2022  02:03 AM            15,033 ht.svg
+02/08/2022  02:03 AM               271 hu.svg
+02/08/2022  02:03 AM               286 ic.svg
+02/08/2022  02:03 AM               234 id.svg
+02/08/2022  02:03 AM               289 ie.svg
+02/08/2022  02:03 AM               897 il.svg
+02/08/2022  02:03 AM             9,921 im.svg
+02/08/2022  02:03 AM             1,070 in.svg
+02/08/2022  02:03 AM            27,444 io.svg
+02/08/2022  02:03 AM             1,473 iq.svg
+02/08/2022  02:03 AM            15,451 ir.svg
+02/08/2022  02:03 AM               521 is.svg
+02/08/2022  02:03 AM               289 it.svg
+02/08/2022  02:03 AM            11,011 je.svg
+02/08/2022  02:03 AM               386 jm.svg
+02/08/2022  02:03 AM               717 jo.svg
+02/08/2022  02:03 AM               471 jp.svg
+02/08/2022  02:03 AM             1,377 ke.svg
+02/08/2022  02:03 AM             3,386 kg.svg
+02/08/2022  02:03 AM             7,271 kh.svg
+02/08/2022  02:03 AM             5,811 ki.svg
+02/08/2022  02:03 AM             1,057 km.svg
+02/08/2022  02:03 AM               811 kn.svg
+02/08/2022  02:03 AM               791 kp.svg
+02/08/2022  02:03 AM             1,821 kr.svg
+02/08/2022  02:03 AM               506 kw.svg
+02/08/2022  02:03 AM            29,731 ky.svg
+02/08/2022  02:03 AM            11,331 kz.svg
+02/08/2022  02:03 AM               457 la.svg
+02/08/2022  02:03 AM             2,814 lb.svg
+02/08/2022  02:03 AM               367 lc.svg
+02/08/2022  02:03 AM             8,290 li.svg
+02/08/2022  02:03 AM            11,323 lk.svg
+02/08/2022  02:03 AM               723 lr.svg
+02/08/2022  02:03 AM             1,213 ls.svg
+02/08/2022  02:03 AM               439 lt.svg
+02/08/2022  02:03 AM               225 lu.svg
+02/08/2022  02:03 AM               230 lv.svg
+02/08/2022  02:03 AM               534 ly.svg
+02/08/2022  02:03 AM               247 ma.svg
+02/08/2022  02:03 AM               234 mc.svg
+02/08/2022  02:03 AM            11,252 md.svg
+02/08/2022  02:03 AM            62,870 me.svg
+02/08/2022  02:03 AM               289 mf.svg
+02/08/2022  02:03 AM               299 mg.svg
+02/08/2022  02:03 AM               738 mh.svg
+02/08/2022  02:03 AM               379 mk.svg
+02/08/2022  02:03 AM               273 ml.svg
+02/08/2022  02:03 AM               844 mm.svg
+02/08/2022  02:03 AM             1,250 mn.svg
+02/08/2022  02:03 AM             1,510 mo.svg
+02/08/2022  02:03 AM            23,403 mp.svg
+02/08/2022  02:03 AM               289 mq.svg
+02/08/2022  02:03 AM               443 mr.svg
+02/08/2022  02:03 AM             9,294 ms.svg
+02/08/2022  02:03 AM             8,788 mt.svg
+02/08/2022  02:03 AM               316 mu.svg
+02/08/2022  02:03 AM               286 mv.svg
+02/08/2022  02:03 AM             3,705 mw.svg
+02/08/2022  02:03 AM            95,406 mx.svg
+02/08/2022  02:03 AM             1,380 my.svg
+02/08/2022  02:03 AM             2,618 mz.svg
+02/08/2022  02:03 AM             1,002 na.svg
+02/08/2022  02:03 AM             1,408 nc.svg
+02/08/2022  02:03 AM               273 ne.svg
+02/08/2022  02:03 AM             5,833 nf.svg
+02/08/2022  02:03 AM               257 ng.svg
+02/08/2022  02:03 AM            18,538 ni.svg
+02/08/2022  02:03 AM               221 nl.svg
+02/08/2022  02:03 AM               318 no.svg
+02/08/2022  02:03 AM             1,059 np.svg
+02/08/2022  02:03 AM               647 nr.svg
+02/08/2022  02:03 AM             1,767 nu.svg
+02/08/2022  02:03 AM             2,885 nz.svg
+02/08/2022  02:03 AM            22,684 om.svg
+02/08/2022  02:03 AM               744 pa.svg
+02/08/2022  02:03 AM            74,181 pe.svg
+02/08/2022  02:03 AM             4,284 pf.svg
+02/08/2022  02:03 AM             1,657 pg.svg
+02/08/2022  02:03 AM             1,573 ph.svg
+02/08/2022  02:03 AM               742 pk.svg
+02/08/2022  02:03 AM               219 pl.svg
+02/08/2022  02:03 AM               289 pm.svg
+02/08/2022  02:03 AM            18,635 pn.svg
+02/08/2022  02:03 AM               634 pr.svg
+02/08/2022  02:03 AM               558 ps.svg
+02/08/2022  02:03 AM             8,363 pt.svg
+02/08/2022  02:03 AM               467 pw.svg
+02/08/2022  02:03 AM            17,245 py.svg
+02/08/2022  02:03 AM               356 qa.svg
+02/08/2022  02:03 AM               289 re.svg
+02/08/2022  02:03 AM               302 ro.svg
+02/08/2022  02:03 AM           187,233 rs.svg
+02/08/2022  02:03 AM               283 ru.svg
+02/08/2022  02:03 AM               744 rw.svg
+02/08/2022  02:03 AM            10,292 sa.svg
+02/08/2022  02:03 AM               950 sb.svg
+02/08/2022  02:03 AM               568 sc.svg
+02/08/2022  02:03 AM               494 sd.svg
+02/08/2022  02:03 AM               228 se.svg
+02/08/2022  02:03 AM               889 sg.svg
+02/08/2022  02:03 AM            33,463 sh.svg
+02/08/2022  02:03 AM             2,057 si.svg
+02/08/2022  02:03 AM               318 sj.svg
+02/08/2022  02:03 AM             1,200 sk.svg
+02/08/2022  02:03 AM               272 sl.svg
+02/08/2022  02:03 AM            15,939 sm.svg
+02/08/2022  02:03 AM               421 sn.svg
+02/08/2022  02:03 AM               494 so.svg
+02/08/2022  02:03 AM               312 sr.svg
+02/08/2022  02:03 AM               383 ss.svg
+02/08/2022  02:03 AM               913 st.svg
+02/08/2022  02:03 AM            83,278 sv.svg
+02/08/2022  02:03 AM            13,279 sx.svg
+02/08/2022  02:03 AM               560 sy.svg
+02/08/2022  02:03 AM             6,748 sz.svg
+02/08/2022  02:03 AM            33,463 ta.svg
+02/08/2022  02:03 AM             7,471 tc.svg
+02/08/2022  02:03 AM               264 td.svg
+02/08/2022  02:03 AM             1,085 tf.svg
+02/08/2022  02:03 AM               725 tg.svg
+02/08/2022  02:03 AM               284 th.svg
+02/08/2022  02:03 AM             1,824 tj.svg
+02/08/2022  02:03 AM               782 tk.svg
+02/08/2022  02:03 AM               600 tl.svg
+02/08/2022  02:03 AM            32,247 tm.svg
+02/08/2022  02:03 AM               752 tn.svg
+02/08/2022  02:03 AM               352 to.svg
+02/08/2022  02:03 AM               550 tr.svg
+02/08/2022  02:03 AM               312 tt.svg
+02/08/2022  02:03 AM             1,780 tv.svg
+02/08/2022  02:03 AM             2,499 tw.svg
+02/08/2022  02:03 AM               546 tz.svg
+02/08/2022  02:03 AM               235 ua.svg
+02/08/2022  02:03 AM             3,953 ug.svg
+02/08/2022  02:03 AM             4,520 um.svg
+02/08/2022  02:03 AM            20,169 un.svg
+02/08/2022  02:03 AM             4,458 us.svg
+02/08/2022  02:03 AM             1,715 uy.svg
+02/08/2022  02:03 AM             1,450 uz.svg
+02/08/2022  02:03 AM            91,164 va.svg
+02/08/2022  02:03 AM               445 vc.svg
+02/08/2022  02:03 AM             1,164 ve.svg
+02/08/2022  02:03 AM            15,453 vg.svg
+02/08/2022  02:03 AM             8,748 vi.svg
+02/08/2022  02:03 AM               491 vn.svg
+02/08/2022  02:03 AM             3,771 vu.svg
+02/08/2022  02:03 AM               289 wf.svg
+02/08/2022  02:03 AM               687 ws.svg
+02/08/2022  02:03 AM             9,647 xk.svg
+02/08/2022  02:03 AM               555 xx.svg
+02/08/2022  02:03 AM               272 ye.svg
+02/08/2022  02:03 AM               289 yt.svg
+02/08/2022  02:03 AM               856 za.svg
+02/08/2022  02:03 AM             5,505 zm.svg
+02/08/2022  02:03 AM             6,783 zw.svg
+             266 File(s)      2,604,825 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\flot
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM           105,744 jquery.flot.js
+07/18/2026  06:33 PM    <DIR>          plugins
+               1 File(s)        105,744 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\flot\plugins
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,483 jquery.flot.axislabels.js
+02/08/2022  02:03 AM             4,235 jquery.flot.browser.js
+02/08/2022  02:03 AM             6,237 jquery.flot.categories.js
+02/08/2022  02:03 AM            13,607 jquery.flot.composeImages.js
+02/08/2022  02:03 AM             6,604 jquery.flot.crosshair.js
+02/08/2022  02:03 AM            24,352 jquery.flot.drawSeries.js
+02/08/2022  02:03 AM            13,266 jquery.flot.errorbars.js
+02/08/2022  02:03 AM             8,679 jquery.flot.fillbetween.js
+02/08/2022  02:03 AM             1,590 jquery.flot.flatdata.js
+02/08/2022  02:03 AM            12,575 jquery.flot.hover.js
+02/08/2022  02:03 AM             7,434 jquery.flot.image.js
+02/08/2022  02:03 AM            16,715 jquery.flot.legend.js
+02/08/2022  02:03 AM             9,871 jquery.flot.logaxis.js
+02/08/2022  02:03 AM            30,346 jquery.flot.navigate.js
+02/08/2022  02:03 AM            32,086 jquery.flot.pie.js
+02/08/2022  02:03 AM             3,323 jquery.flot.resize.js
+02/08/2022  02:03 AM             1,290 jquery.flot.saturated.js
+02/08/2022  02:03 AM            19,398 jquery.flot.selection.js
+02/08/2022  02:03 AM             8,067 jquery.flot.stack.js
+02/08/2022  02:03 AM             3,399 jquery.flot.symbol.js
+02/08/2022  02:03 AM             4,512 jquery.flot.threshold.js
+02/08/2022  02:03 AM            21,923 jquery.flot.time.js
+02/08/2022  02:03 AM            10,920 jquery.flot.touch.js
+02/08/2022  02:03 AM            13,455 jquery.flot.touchNavigate.js
+02/08/2022  02:03 AM               254 jquery.flot.uiConstants.js
+              25 File(s)        281,621 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\fontawesome-free
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+07/18/2026  06:33 PM    <DIR>          css
+07/18/2026  06:33 PM    <DIR>          webfonts
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\fontawesome-free\css
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM            73,577 all.css
+02/08/2022  02:03 AM            59,305 all.min.css
+02/08/2022  02:03 AM               732 brands.css
+02/08/2022  02:03 AM               675 brands.min.css
+02/08/2022  02:03 AM            71,942 fontawesome.css
+02/08/2022  02:03 AM            57,873 fontawesome.min.css
+02/08/2022  02:03 AM               734 regular.css
+02/08/2022  02:03 AM               677 regular.min.css
+02/08/2022  02:03 AM               727 solid.css
+02/08/2022  02:03 AM               669 solid.min.css
+02/08/2022  02:03 AM             8,077 svg-with-js.css
+02/08/2022  02:03 AM             6,359 svg-with-js.min.css
+02/08/2022  02:03 AM            41,312 v4-shims.css
+02/08/2022  02:03 AM            26,702 v4-shims.min.css
+              14 File(s)        349,361 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\fontawesome-free\webfonts
+
+07/18/2026  06:33 PM    <DIR>          .
+07/18/2026  06:33 PM    <DIR>          ..
+02/08/2022  02:03 AM           134,294 fa-brands-400.eot
+02/08/2022  02:03 AM           747,927 fa-brands-400.svg
+02/08/2022  02:03 AM           133,988 fa-brands-400.ttf
+02/08/2022  02:03 AM            89,988 fa-brands-400.woff
+02/08/2022  02:03 AM            76,736 fa-brands-400.woff2
+02/08/2022  02:03 AM            34,034 fa-regular-400.eot
+02/08/2022  02:03 AM           144,714 fa-regular-400.svg
+02/08/2022  02:03 AM            33,736 fa-regular-400.ttf
+02/08/2022  02:03 AM            16,276 fa-regular-400.woff
+02/08/2022  02:03 AM            13,224 fa-regular-400.woff2
+02/08/2022  02:03 AM           203,030 fa-solid-900.eot
+02/08/2022  02:03 AM           918,991 fa-solid-900.svg
+02/08/2022  02:03 AM           202,744 fa-solid-900.ttf
+02/08/2022  02:03 AM           101,648 fa-solid-900.woff
+02/08/2022  02:03 AM            78,268 fa-solid-900.woff2
+              15 File(s)      2,929,598 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\fullcalendar
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             1,066 LICENSE.txt
+07/18/2026  06:34 PM    <DIR>          locales
+02/08/2022  02:03 AM            45,153 locales-all.js
+02/08/2022  02:03 AM            23,977 locales-all.min.js
+02/08/2022  02:03 AM            40,954 main.css
+02/08/2022  02:03 AM           716,106 main.js
+02/08/2022  02:03 AM            25,473 main.min.css
+02/08/2022  02:03 AM           268,430 main.min.js
+               7 File(s)      1,121,159 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\fullcalendar\locales
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM               588 af.js
+02/08/2022  02:03 AM               644 ar-dz.js
+02/08/2022  02:03 AM               645 ar-kw.js
+02/08/2022  02:03 AM               647 ar-ly.js
+02/08/2022  02:03 AM               647 ar-ma.js
+02/08/2022  02:03 AM               644 ar-sa.js
+02/08/2022  02:03 AM               644 ar-tn.js
+02/08/2022  02:03 AM               640 ar.js
+02/08/2022  02:03 AM               633 az.js
+02/08/2022  02:03 AM               649 bg.js
+02/08/2022  02:03 AM               723 bn.js
+02/08/2022  02:03 AM               622 bs.js
+02/08/2022  02:03 AM               580 ca.js
+02/08/2022  02:03 AM               618 cs.js
+02/08/2022  02:03 AM               592 cy.js
+02/08/2022  02:03 AM               571 da.js
+02/08/2022  02:03 AM             1,757 de-at.js
+02/08/2022  02:03 AM             1,750 de.js
+02/08/2022  02:03 AM               702 el.js
+02/08/2022  02:03 AM               538 en-au.js
+02/08/2022  02:03 AM               538 en-gb.js
+02/08/2022  02:03 AM               538 en-nz.js
+02/08/2022  02:03 AM               572 eo.js
+02/08/2022  02:03 AM               567 es-us.js
+02/08/2022  02:03 AM             1,177 es.js
+02/08/2022  02:03 AM               621 et.js
+02/08/2022  02:03 AM               573 eu.js
+02/08/2022  02:03 AM               678 fa.js
+02/08/2022  02:03 AM               596 fi.js
+02/08/2022  02:03 AM               477 fr-ca.js
+02/08/2022  02:03 AM               626 fr-ch.js
+02/08/2022  02:03 AM               621 fr.js
+02/08/2022  02:03 AM               564 gl.js
+02/08/2022  02:03 AM               478 he.js
+02/08/2022  02:03 AM               770 hi.js
+02/08/2022  02:03 AM               618 hr.js
+02/08/2022  02:03 AM               575 hu.js
+02/08/2022  02:03 AM               718 hy-am.js
+02/08/2022  02:03 AM               581 id.js
+02/08/2022  02:03 AM               585 is.js
+02/08/2022  02:03 AM               622 it.js
+02/08/2022  02:03 AM               469 ja.js
+02/08/2022  02:03 AM               639 ka.js
+02/08/2022  02:03 AM               681 kk.js
+02/08/2022  02:03 AM               788 km.js
+02/08/2022  02:03 AM               417 ko.js
+02/08/2022  02:03 AM               656 ku.js
+02/08/2022  02:03 AM               582 lb.js
+02/08/2022  02:03 AM               584 lt.js
+02/08/2022  02:03 AM               613 lv.js
+02/08/2022  02:03 AM               539 mk.js
+02/08/2022  02:03 AM               639 ms.js
+02/08/2022  02:03 AM               865 nb.js
+02/08/2022  02:03 AM               741 ne.js
+02/08/2022  02:03 AM               577 nl.js
+02/08/2022  02:03 AM               566 nn.js
+02/08/2022  02:03 AM               598 pl.js
+02/08/2022  02:03 AM               468 pt-br.js
+02/08/2022  02:03 AM               575 pt.js
+02/08/2022  02:03 AM               632 ro.js
+02/08/2022  02:03 AM               693 ru.js
+02/08/2022  02:03 AM               645 si-lk.js
+02/08/2022  02:03 AM               634 sk.js
+02/08/2022  02:03 AM               576 sl.js
+02/08/2022  02:03 AM               431 sm.js
+02/08/2022  02:03 AM               622 sq.js
+02/08/2022  02:03 AM               693 sr-cyrl.js
+02/08/2022  02:03 AM               619 sr.js
+02/08/2022  02:03 AM             1,193 sv.js
+02/08/2022  02:03 AM               826 ta-in.js
+02/08/2022  02:03 AM               861 th.js
+02/08/2022  02:03 AM               569 tr.js
+02/08/2022  02:03 AM               284 ug.js
+02/08/2022  02:03 AM               724 uk.js
+02/08/2022  02:03 AM               375 uz.js
+02/08/2022  02:03 AM               641 vi.js
+02/08/2022  02:03 AM               726 zh-cn.js
+02/08/2022  02:03 AM               423 zh-tw.js
+              78 File(s)         51,093 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\icheck-bootstrap
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM            14,967 icheck-bootstrap.css
+02/08/2022  02:03 AM            12,505 icheck-bootstrap.min.css
+02/08/2022  02:03 AM             1,097 LICENSE
+               3 File(s)         28,569 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\inputmask
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM               117 inputmask.es6.js
+02/08/2022  02:03 AM           196,532 inputmask.js
+02/08/2022  02:03 AM           101,588 inputmask.min.js
+02/08/2022  02:03 AM           192,624 jquery.inputmask.js
+02/08/2022  02:03 AM            99,426 jquery.inputmask.min.js
+               5 File(s)        590,287 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\ion-rangeslider
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+07/18/2026  06:34 PM    <DIR>          css
+07/18/2026  06:34 PM    <DIR>          js
+02/08/2022  02:03 AM             1,099 License.md
+               1 File(s)          1,099 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\ion-rangeslider\css
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM            13,296 ion.rangeSlider.css
+02/08/2022  02:03 AM            11,084 ion.rangeSlider.min.css
+               2 File(s)         24,380 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\ion-rangeslider\js
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM            84,707 ion.rangeSlider.js
+02/08/2022  02:03 AM            41,171 ion.rangeSlider.min.js
+               2 File(s)        125,878 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\jquery
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM           288,580 jquery.js
+02/08/2022  02:03 AM            89,501 jquery.min.js
+02/08/2022  02:03 AM           137,960 jquery.min.map
+02/08/2022  02:03 AM           235,341 jquery.slim.js
+02/08/2022  02:03 AM            72,372 jquery.slim.min.js
+02/08/2022  02:03 AM           110,315 jquery.slim.min.map
+               6 File(s)        934,069 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\jquery-knob
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM            10,804 jquery.knob.min.js
+               1 File(s)         10,804 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\jquery-mapael
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM           123,002 jquery.mapael.js
+02/08/2022  02:03 AM            35,973 jquery.mapael.min.js
+07/18/2026  06:34 PM    <DIR>          maps
+               2 File(s)        158,975 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\jquery-mapael\maps
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM           139,950 france_departments.js
+02/08/2022  02:03 AM           135,424 france_departments.min.js
+02/08/2022  02:03 AM               116 README.txt
+02/08/2022  02:03 AM            65,293 usa_states.js
+02/08/2022  02:03 AM            60,834 usa_states.min.js
+02/08/2022  02:03 AM           173,093 world_countries.js
+02/08/2022  02:03 AM           166,542 world_countries.min.js
+02/08/2022  02:03 AM           117,014 world_countries_mercator.js
+02/08/2022  02:03 AM           109,271 world_countries_mercator.min.js
+02/08/2022  02:03 AM            86,678 world_countries_miller.js
+02/08/2022  02:03 AM            77,870 world_countries_miller.min.js
+              11 File(s)      1,132,085 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\jquery-mousewheel
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             8,267 jquery.mousewheel.js
+02/08/2022  02:03 AM             1,616 LICENSE.txt
+               2 File(s)          9,883 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\jquery-ui
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+07/18/2026  06:34 PM    <DIR>          images
+02/08/2022  02:03 AM            37,452 jquery-ui.css
+02/08/2022  02:03 AM           528,735 jquery-ui.js
+02/08/2022  02:03 AM            32,130 jquery-ui.min.css
+02/08/2022  02:03 AM           254,921 jquery-ui.min.js
+02/08/2022  02:03 AM            18,718 jquery-ui.structure.css
+02/08/2022  02:03 AM            15,560 jquery-ui.structure.min.css
+02/08/2022  02:03 AM            18,784 jquery-ui.theme.css
+02/08/2022  02:03 AM            13,891 jquery-ui.theme.min.css
+02/08/2022  02:03 AM             1,817 LICENSE.txt
+               9 File(s)        922,008 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\jquery-ui\images
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,090 ui-icons_444444_256x240.png
+02/08/2022  02:03 AM             7,074 ui-icons_555555_256x240.png
+02/08/2022  02:03 AM             4,618 ui-icons_777620_256x240.png
+02/08/2022  02:03 AM             7,111 ui-icons_777777_256x240.png
+02/08/2022  02:03 AM             4,618 ui-icons_cc0000_256x240.png
+02/08/2022  02:03 AM             6,487 ui-icons_ffffff_256x240.png
+               6 File(s)         36,998 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\jquery-validation
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM            52,032 additional-methods.js
+02/08/2022  02:03 AM            22,659 additional-methods.min.js
+02/08/2022  02:03 AM            50,963 jquery.validate.js
+02/08/2022  02:03 AM            24,430 jquery.validate.min.js
+07/18/2026  06:34 PM    <DIR>          localization
+               4 File(s)        150,084 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\jquery-validation\localization
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             1,699 messages_ar.js
+02/08/2022  02:03 AM             1,556 messages_ar.min.js
+02/08/2022  02:03 AM             1,717 messages_az.js
+02/08/2022  02:03 AM             1,573 messages_az.min.js
+02/08/2022  02:03 AM             1,948 messages_bg.js
+02/08/2022  02:03 AM             1,789 messages_bg.min.js
+02/08/2022  02:03 AM             2,293 messages_bn_BD.js
+02/08/2022  02:03 AM             2,150 messages_bn_BD.min.js
+02/08/2022  02:03 AM             1,546 messages_ca.js
+02/08/2022  02:03 AM             1,409 messages_ca.min.js
+02/08/2022  02:03 AM             1,515 messages_cs.js
+02/08/2022  02:03 AM             1,358 messages_cs.min.js
+02/08/2022  02:03 AM             1,958 messages_da.js
+02/08/2022  02:03 AM             1,781 messages_da.min.js
+02/08/2022  02:03 AM             4,917 messages_de.js
+02/08/2022  02:03 AM             4,624 messages_de.min.js
+02/08/2022  02:03 AM             2,183 messages_el.js
+02/08/2022  02:03 AM             2,039 messages_el.min.js
+02/08/2022  02:03 AM             1,684 messages_es.js
+02/08/2022  02:03 AM             1,537 messages_es.min.js
+02/08/2022  02:03 AM             1,735 messages_es_AR.js
+02/08/2022  02:03 AM             1,562 messages_es_AR.min.js
+02/08/2022  02:03 AM             1,701 messages_es_PE.js
+02/08/2022  02:03 AM             1,532 messages_es_PE.min.js
+02/08/2022  02:03 AM             1,459 messages_et.js
+02/08/2022  02:03 AM             1,317 messages_et.min.js
+02/08/2022  02:03 AM             1,517 messages_eu.js
+02/08/2022  02:03 AM             1,372 messages_eu.min.js
+02/08/2022  02:03 AM             2,041 messages_fa.js
+02/08/2022  02:03 AM             1,885 messages_fa.min.js
+02/08/2022  02:03 AM             1,570 messages_fi.js
+02/08/2022  02:03 AM             1,427 messages_fi.min.js
+02/08/2022  02:03 AM             3,538 messages_fr.js
+02/08/2022  02:03 AM             3,301 messages_fr.min.js
+02/08/2022  02:03 AM             2,318 messages_ge.js
+02/08/2022  02:03 AM             2,120 messages_ge.min.js
+02/08/2022  02:03 AM             1,737 messages_gl.js
+02/08/2022  02:03 AM             1,557 messages_gl.min.js
+02/08/2022  02:03 AM             1,518 messages_he.js
+02/08/2022  02:03 AM             1,378 messages_he.min.js
+02/08/2022  02:03 AM             1,357 messages_hr.js
+02/08/2022  02:03 AM             1,213 messages_hr.min.js
+02/08/2022  02:03 AM             1,405 messages_hu.js
+02/08/2022  02:03 AM             1,265 messages_hu.min.js
+02/08/2022  02:03 AM             1,772 messages_hy_AM.js
+02/08/2022  02:03 AM             1,613 messages_hy_AM.min.js
+02/08/2022  02:03 AM             1,449 messages_id.js
+02/08/2022  02:03 AM             1,310 messages_id.min.js
+02/08/2022  02:03 AM             1,279 messages_is.js
+02/08/2022  02:03 AM             1,144 messages_is.min.js
+02/08/2022  02:03 AM             1,541 messages_it.js
+02/08/2022  02:03 AM             1,391 messages_it.min.js
+02/08/2022  02:03 AM             1,762 messages_ja.js
+02/08/2022  02:03 AM             1,617 messages_ja.min.js
+02/08/2022  02:03 AM             2,654 messages_ka.js
+02/08/2022  02:03 AM             2,502 messages_ka.min.js
+02/08/2022  02:03 AM             2,153 messages_kk.js
+02/08/2022  02:03 AM             2,005 messages_kk.min.js
+02/08/2022  02:03 AM             1,453 messages_ko.js
+02/08/2022  02:03 AM             1,315 messages_ko.min.js
+02/08/2022  02:03 AM             1,559 messages_lt.js
+02/08/2022  02:03 AM             1,411 messages_lt.min.js
+02/08/2022  02:03 AM             1,520 messages_lv.js
+02/08/2022  02:03 AM             1,374 messages_lv.min.js
+02/08/2022  02:03 AM             1,795 messages_mk.js
+02/08/2022  02:03 AM             1,631 messages_mk.min.js
+02/08/2022  02:03 AM             1,461 messages_my.js
+02/08/2022  02:03 AM             1,327 messages_my.min.js
+02/08/2022  02:03 AM             2,032 messages_nl.js
+02/08/2022  02:03 AM             1,811 messages_nl.min.js
+02/08/2022  02:03 AM             1,297 messages_no.js
+02/08/2022  02:03 AM             1,158 messages_no.min.js
+02/08/2022  02:03 AM             1,773 messages_pl.js
+02/08/2022  02:03 AM             1,607 messages_pl.min.js
+02/08/2022  02:03 AM             5,942 messages_pt_BR.js
+02/08/2022  02:03 AM             5,575 messages_pt_BR.min.js
+02/08/2022  02:03 AM             1,885 messages_pt_PT.js
+02/08/2022  02:03 AM             1,708 messages_pt_PT.min.js
+02/08/2022  02:03 AM             1,648 messages_ro.js
+02/08/2022  02:03 AM             1,503 messages_ro.min.js
+02/08/2022  02:03 AM             2,166 messages_ru.js
+02/08/2022  02:03 AM             2,013 messages_ru.min.js
+02/08/2022  02:03 AM             1,668 messages_sd.js
+02/08/2022  02:03 AM             1,480 messages_sd.min.js
+02/08/2022  02:03 AM             1,437 messages_si.js
+02/08/2022  02:03 AM             1,307 messages_si.min.js
+02/08/2022  02:03 AM             1,240 messages_sk.js
+02/08/2022  02:03 AM             1,086 messages_sk.min.js
+02/08/2022  02:03 AM             1,461 messages_sl.js
+02/08/2022  02:03 AM             1,312 messages_sl.min.js
+02/08/2022  02:03 AM             1,855 messages_sr.js
+02/08/2022  02:03 AM             1,697 messages_sr.min.js
+02/08/2022  02:03 AM             1,445 messages_sr_lat.js
+02/08/2022  02:03 AM             1,270 messages_sr_lat.min.js
+02/08/2022  02:03 AM             1,412 messages_sv.js
+02/08/2022  02:03 AM             1,275 messages_sv.min.js
+02/08/2022  02:03 AM             2,212 messages_th.js
+02/08/2022  02:03 AM             2,076 messages_th.min.js
+02/08/2022  02:03 AM             2,065 messages_tj.js
+02/08/2022  02:03 AM             1,907 messages_tj.min.js
+02/08/2022  02:03 AM             1,792 messages_tr.js
+02/08/2022  02:03 AM             1,646 messages_tr.min.js
+02/08/2022  02:03 AM             2,121 messages_uk.js
+02/08/2022  02:03 AM             1,960 messages_uk.min.js
+02/08/2022  02:03 AM             1,821 messages_ur.js
+02/08/2022  02:03 AM             1,686 messages_ur.min.js
+02/08/2022  02:03 AM             1,297 messages_vi.js
+02/08/2022  02:03 AM             1,150 messages_vi.min.js
+02/08/2022  02:03 AM             1,401 messages_zh.js
+02/08/2022  02:03 AM             1,231 messages_zh.min.js
+02/08/2022  02:03 AM             1,373 messages_zh_TW.js
+02/08/2022  02:03 AM             1,180 messages_zh_TW.min.js
+02/08/2022  02:03 AM               688 methods_de.js
+02/08/2022  02:03 AM               557 methods_de.min.js
+02/08/2022  02:03 AM               691 methods_es_CL.js
+02/08/2022  02:03 AM               557 methods_es_CL.min.js
+02/08/2022  02:03 AM               667 methods_fi.js
+02/08/2022  02:03 AM               536 methods_fi.min.js
+02/08/2022  02:03 AM               688 methods_it.js
+02/08/2022  02:03 AM               557 methods_it.min.js
+02/08/2022  02:03 AM               700 methods_nl.js
+02/08/2022  02:03 AM               569 methods_nl.min.js
+02/08/2022  02:03 AM               554 methods_pt.js
+02/08/2022  02:03 AM               459 methods_pt.min.js
+             124 File(s)        208,343 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\jqvmap
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM            34,341 jquery.vmap.js
+02/08/2022  02:03 AM            21,150 jquery.vmap.min.js
+02/08/2022  02:03 AM               746 jqvmap.css
+02/08/2022  02:03 AM               613 jqvmap.min.css
+07/18/2026  06:34 PM    <DIR>          maps
+               4 File(s)         56,850 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\jqvmap\maps
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+07/18/2026  06:34 PM    <DIR>          continents
+02/08/2022  02:03 AM            93,036 jquery.vmap.algeria.js
+02/08/2022  02:03 AM            37,115 jquery.vmap.argentina.js
+02/08/2022  02:03 AM           147,488 jquery.vmap.brazil.js
+02/08/2022  02:03 AM           125,280 jquery.vmap.canada.js
+02/08/2022  02:03 AM            64,528 jquery.vmap.croatia.js
+02/08/2022  02:03 AM            97,652 jquery.vmap.europe.js
+02/08/2022  02:03 AM           144,036 jquery.vmap.france.js
+02/08/2022  02:03 AM            55,439 jquery.vmap.germany.js
+02/08/2022  02:03 AM            82,230 jquery.vmap.greece.js
+02/08/2022  02:03 AM           138,854 jquery.vmap.indonesia.js
+02/08/2022  02:03 AM            79,936 jquery.vmap.iran.js
+02/08/2022  02:03 AM            52,803 jquery.vmap.iraq.js
+02/08/2022  02:03 AM            19,602 jquery.vmap.new_regions_france.js
+02/08/2022  02:03 AM           157,651 jquery.vmap.russia.js
+02/08/2022  02:03 AM            99,538 jquery.vmap.serbia.js
+02/08/2022  02:03 AM            75,324 jquery.vmap.tunisia.js
+02/08/2022  02:03 AM           185,873 jquery.vmap.turkey.js
+02/08/2022  02:03 AM           242,383 jquery.vmap.ukraine.js
+02/08/2022  02:03 AM         1,142,757 jquery.vmap.usa.counties.js
+02/08/2022  02:03 AM           944,497 jquery.vmap.usa.districts.js
+02/08/2022  02:03 AM            47,712 jquery.vmap.usa.js
+02/08/2022  02:03 AM            60,599 jquery.vmap.world.js
+              22 File(s)      4,094,333 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\jqvmap\maps\continents
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM            16,037 jquery.vmap.africa.js
+02/08/2022  02:03 AM            29,671 jquery.vmap.asia.js
+02/08/2022  02:03 AM             3,752 jquery.vmap.australia.js
+02/08/2022  02:03 AM            15,688 jquery.vmap.europe.js
+02/08/2022  02:03 AM            16,476 jquery.vmap.north-america.js
+02/08/2022  02:03 AM             6,098 jquery.vmap.south-america.js
+               6 File(s)         87,722 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\jsgrid
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+07/18/2026  06:34 PM    <DIR>          demos
+07/18/2026  06:34 PM    <DIR>          i18n
+02/08/2022  02:03 AM            34,543 jsgrid-theme.css
+02/08/2022  02:03 AM            33,450 jsgrid-theme.min.css
+02/08/2022  02:03 AM             2,177 jsgrid.css
+02/08/2022  02:03 AM            75,998 jsgrid.js
+02/08/2022  02:03 AM             1,802 jsgrid.min.css
+02/08/2022  02:03 AM            37,211 jsgrid.min.js
+               6 File(s)        185,181 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\jsgrid\demos
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM            24,552 db.js
+               1 File(s)         24,552 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\jsgrid\i18n
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             1,874 jsgrid-de.js
+02/08/2022  02:03 AM             1,783 jsgrid-es.js
+02/08/2022  02:03 AM             1,822 jsgrid-fr.js
+02/08/2022  02:03 AM             1,850 jsgrid-he.js
+02/08/2022  02:03 AM             1,932 jsgrid-ja.js
+02/08/2022  02:03 AM             2,901 jsgrid-ka.js
+02/08/2022  02:03 AM             2,061 jsgrid-pl.js
+02/08/2022  02:03 AM             1,830 jsgrid-pt-br.js
+02/08/2022  02:03 AM             1,824 jsgrid-pt.js
+02/08/2022  02:03 AM             2,300 jsgrid-ru.js
+02/08/2022  02:03 AM             1,791 jsgrid-tr.js
+02/08/2022  02:03 AM             1,663 jsgrid-zh-cn.js
+02/08/2022  02:03 AM             1,687 jsgrid-zh-tw.js
+              13 File(s)         25,318 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\jszip
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM           366,649 jszip.js
+02/08/2022  02:03 AM            95,778 jszip.min.js
+               2 File(s)        462,427 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\moment
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+07/18/2026  06:34 PM    <DIR>          locale
+02/08/2022  02:03 AM           444,378 locales.js
+02/08/2022  02:03 AM           310,354 locales.min.js
+02/08/2022  02:03 AM           140,134 locales.min.js.map
+02/08/2022  02:03 AM           617,694 moment-with-locales.js
+02/08/2022  02:03 AM           369,176 moment-with-locales.min.js
+02/08/2022  02:03 AM           230,179 moment-with-locales.min.js.map
+02/08/2022  02:03 AM            58,862 moment.min.js
+02/08/2022  02:03 AM            86,532 moment.min.js.map
+               8 File(s)      2,257,309 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\moment\locale
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,753 af.js
+02/08/2022  02:03 AM             5,377 ar-dz.js
+02/08/2022  02:03 AM             2,458 ar-kw.js
+02/08/2022  02:03 AM             5,652 ar-ly.js
+02/08/2022  02:03 AM             2,513 ar-ma.js
+02/08/2022  02:03 AM             3,762 ar-sa.js
+02/08/2022  02:03 AM             2,460 ar-tn.js
+02/08/2022  02:03 AM             6,136 ar.js
+02/08/2022  02:03 AM             3,550 az.js
+02/08/2022  02:03 AM             5,992 be.js
+02/08/2022  02:03 AM             3,623 bg.js
+02/08/2022  02:03 AM             2,233 bm.js
+02/08/2022  02:03 AM             5,157 bn-bd.js
+02/08/2022  02:03 AM             4,670 bn.js
+02/08/2022  02:03 AM             5,171 bo.js
+02/08/2022  02:03 AM             5,484 br.js
+02/08/2022  02:03 AM             5,367 bs.js
+02/08/2022  02:03 AM             3,687 ca.js
+02/08/2022  02:03 AM             7,487 cs.js
+02/08/2022  02:03 AM             2,893 cv.js
+02/08/2022  02:03 AM             3,522 cy.js
+02/08/2022  02:03 AM             2,161 da.js
+02/08/2022  02:03 AM             3,249 de-at.js
+02/08/2022  02:03 AM             3,084 de-ch.js
+02/08/2022  02:03 AM             3,172 de.js
+02/08/2022  02:03 AM             3,140 dv.js
+02/08/2022  02:03 AM             4,577 el.js
+02/08/2022  02:03 AM             2,625 en-au.js
+02/08/2022  02:03 AM             2,458 en-ca.js
+02/08/2022  02:03 AM             2,631 en-gb.js
+02/08/2022  02:03 AM             2,629 en-ie.js
+02/08/2022  02:03 AM             2,451 en-il.js
+02/08/2022  02:03 AM             2,625 en-in.js
+02/08/2022  02:03 AM             2,634 en-nz.js
+02/08/2022  02:03 AM             2,643 en-SG.js
+02/08/2022  02:03 AM             2,918 eo.js
+02/08/2022  02:03 AM             4,141 es-do.js
+02/08/2022  02:03 AM             4,214 es-mx.js
+02/08/2022  02:03 AM             4,238 es-us.js
+02/08/2022  02:03 AM             4,198 es.js
+02/08/2022  02:03 AM             3,245 et.js
+02/08/2022  02:03 AM             2,504 eu.js
+02/08/2022  02:03 AM             3,938 fa.js
+02/08/2022  02:03 AM             4,384 fi.js
+02/08/2022  02:03 AM             2,326 fil.js
+02/08/2022  02:03 AM             2,296 fo.js
+02/08/2022  02:03 AM             2,684 fr-ca.js
+02/08/2022  02:03 AM             2,859 fr-ch.js
+02/08/2022  02:03 AM             4,155 fr.js
+02/08/2022  02:03 AM             2,911 fy.js
+02/08/2022  02:03 AM             3,056 ga.js
+02/08/2022  02:03 AM             3,076 gd.js
+02/08/2022  02:03 AM             2,947 gl.js
+02/08/2022  02:03 AM             6,292 gom-deva.js
+02/08/2022  02:03 AM             4,938 gom-latn.js
+02/08/2022  02:03 AM             4,916 gu.js
+02/08/2022  02:03 AM             3,897 he.js
+02/08/2022  02:03 AM             7,323 hi.js
+02/08/2022  02:03 AM             5,614 hr.js
+02/08/2022  02:03 AM             4,585 hu.js
+02/08/2022  02:03 AM             3,892 hy-am.js
+02/08/2022  02:03 AM             2,995 id.js
+02/08/2022  02:03 AM             5,314 is.js
+02/08/2022  02:03 AM             2,521 it-ch.js
+02/08/2022  02:03 AM             3,987 it.js
+02/08/2022  02:03 AM             4,867 ja.js
+02/08/2022  02:03 AM             3,004 jv.js
+02/08/2022  02:03 AM             4,180 ka.js
+02/08/2022  02:03 AM             3,139 kk.js
+02/08/2022  02:03 AM             4,070 km.js
+02/08/2022  02:03 AM             5,044 kn.js
+02/08/2022  02:03 AM             2,839 ko.js
+02/08/2022  02:03 AM             4,108 ku.js
+02/08/2022  02:03 AM             3,173 ky.js
+02/08/2022  02:03 AM             5,089 lb.js
+02/08/2022  02:03 AM             3,149 lo.js
+02/08/2022  02:03 AM             4,777 lt.js
+02/08/2022  02:03 AM             4,117 lv.js
+02/08/2022  02:03 AM             4,451 me.js
+02/08/2022  02:03 AM             2,563 mi.js
+02/08/2022  02:03 AM             3,682 mk.js
+02/08/2022  02:03 AM             3,895 ml.js
+02/08/2022  02:03 AM             4,110 mn.js
+02/08/2022  02:03 AM             7,674 mr.js
+02/08/2022  02:03 AM             2,954 ms-my.js
+02/08/2022  02:03 AM             2,897 ms.js
+02/08/2022  02:03 AM             2,208 mt.js
+02/08/2022  02:03 AM             3,762 my.js
+02/08/2022  02:03 AM             2,461 nb.js
+02/08/2022  02:03 AM             4,811 ne.js
+02/08/2022  02:03 AM             3,875 nl-be.js
+02/08/2022  02:03 AM             3,912 nl.js
+02/08/2022  02:03 AM             2,390 nn.js
+02/08/2022  02:03 AM             3,094 oc-lnc.js
+02/08/2022  02:03 AM             4,986 pa-in.js
+02/08/2022  02:03 AM             4,996 pl.js
+02/08/2022  02:03 AM             2,390 pt-br.js
+02/08/2022  02:03 AM             2,520 pt.js
+02/08/2022  02:03 AM             2,911 ro.js
+02/08/2022  02:03 AM             9,442 ru.js
+02/08/2022  02:03 AM             2,793 sd.js
+02/08/2022  02:03 AM             2,387 se.js
+02/08/2022  02:03 AM             3,257 si.js
+02/08/2022  02:03 AM             6,045 sk.js
+02/08/2022  02:03 AM             7,091 sl.js
+02/08/2022  02:03 AM             2,559 sq.js
+02/08/2022  02:03 AM             5,000 sr-cyrl.js
+02/08/2022  02:03 AM             4,519 sr.js
+02/08/2022  02:03 AM             3,208 ss.js
+02/08/2022  02:03 AM             2,658 sv.js
+02/08/2022  02:03 AM             2,171 sw.js
+02/08/2022  02:03 AM             5,600 ta.js
+02/08/2022  02:03 AM             4,024 te.js
+02/08/2022  02:03 AM             2,741 tet.js
+02/08/2022  02:03 AM             4,364 tg.js
+02/08/2022  02:03 AM             3,296 th.js
+02/08/2022  02:03 AM             3,168 tk.js
+02/08/2022  02:03 AM             2,287 tl-ph.js
+02/08/2022  02:03 AM             4,553 tlh.js
+02/08/2022  02:03 AM             3,663 tr.js
+02/08/2022  02:03 AM             3,779 tzl.js
+02/08/2022  02:03 AM             2,217 tzm-latn.js
+02/08/2022  02:03 AM             2,840 tzm.js
+02/08/2022  02:03 AM             4,624 ug-cn.js
+02/08/2022  02:03 AM             6,819 uk.js
+02/08/2022  02:03 AM             2,840 ur.js
+02/08/2022  02:03 AM             2,163 uz-latn.js
+02/08/2022  02:03 AM             2,409 uz.js
+02/08/2022  02:03 AM             3,046 vi.js
+02/08/2022  02:03 AM             2,930 x-pseudo.js
+02/08/2022  02:03 AM             2,419 yo.js
+02/08/2022  02:03 AM             4,507 zh-cn.js
+02/08/2022  02:03 AM             3,832 zh-hk.js
+02/08/2022  02:03 AM             3,782 zh-mo.js
+02/08/2022  02:03 AM             3,729 zh-tw.js
+             135 File(s)        511,250 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\overlayScrollbars
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+07/18/2026  06:34 PM    <DIR>          css
+07/18/2026  06:34 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\overlayScrollbars\css
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM            24,389 OverlayScrollbars.css
+02/08/2022  02:03 AM            20,020 OverlayScrollbars.min.css
+               2 File(s)         44,409 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\overlayScrollbars\js
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM           323,590 jquery.overlayScrollbars.js
+02/08/2022  02:03 AM            42,602 jquery.overlayScrollbars.min.js
+02/08/2022  02:03 AM           369,325 OverlayScrollbars.js
+02/08/2022  02:03 AM            53,768 OverlayScrollbars.min.js
+               4 File(s)        789,285 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\pace-progress
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM            26,685 pace.js
+02/08/2022  02:03 AM            12,603 pace.min.js
+07/18/2026  06:34 PM    <DIR>          themes
+               2 File(s)         39,288 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\pace-progress\themes
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+07/18/2026  06:34 PM    <DIR>          black
+07/18/2026  06:34 PM    <DIR>          blue
+07/18/2026  06:34 PM    <DIR>          green
+07/18/2026  06:34 PM    <DIR>          orange
+07/18/2026  06:34 PM    <DIR>          pink
+07/18/2026  06:34 PM    <DIR>          purple
+07/18/2026  06:34 PM    <DIR>          red
+07/18/2026  06:34 PM    <DIR>          silver
+07/18/2026  06:34 PM    <DIR>          white
+07/18/2026  06:34 PM    <DIR>          yellow
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\pace-progress\themes\black
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,324 pace-theme-barber-shop.css
+02/08/2022  02:03 AM               872 pace-theme-big-counter.css
+02/08/2022  02:03 AM             5,115 pace-theme-bounce.css
+02/08/2022  02:03 AM             2,820 pace-theme-center-atom.css
+02/08/2022  02:03 AM             2,181 pace-theme-center-circle.css
+02/08/2022  02:03 AM             1,623 pace-theme-center-radar.css
+02/08/2022  02:03 AM             1,035 pace-theme-center-simple.css
+02/08/2022  02:03 AM             2,002 pace-theme-corner-indicator.css
+02/08/2022  02:03 AM               451 pace-theme-fill-left.css
+02/08/2022  02:03 AM             2,205 pace-theme-flash.css
+02/08/2022  02:03 AM               899 pace-theme-flat-top.css
+02/08/2022  02:03 AM             9,491 pace-theme-loading-bar.css
+02/08/2022  02:03 AM             3,064 pace-theme-mac-osx.css
+02/08/2022  02:03 AM            35,300 pace-theme-material.css
+02/08/2022  02:03 AM               423 pace-theme-minimal.css
+              15 File(s)         70,805 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\pace-progress\themes\blue
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,324 pace-theme-barber-shop.css
+02/08/2022  02:03 AM               877 pace-theme-big-counter.css
+02/08/2022  02:03 AM             5,115 pace-theme-bounce.css
+02/08/2022  02:03 AM             2,820 pace-theme-center-atom.css
+02/08/2022  02:03 AM             2,186 pace-theme-center-circle.css
+02/08/2022  02:03 AM             1,623 pace-theme-center-radar.css
+02/08/2022  02:03 AM             1,035 pace-theme-center-simple.css
+02/08/2022  02:03 AM             2,002 pace-theme-corner-indicator.css
+02/08/2022  02:03 AM               456 pace-theme-fill-left.css
+02/08/2022  02:03 AM             2,205 pace-theme-flash.css
+02/08/2022  02:03 AM               899 pace-theme-flat-top.css
+02/08/2022  02:03 AM             9,491 pace-theme-loading-bar.css
+02/08/2022  02:03 AM             3,064 pace-theme-mac-osx.css
+02/08/2022  02:03 AM            35,300 pace-theme-material.css
+02/08/2022  02:03 AM               423 pace-theme-minimal.css
+              15 File(s)         70,820 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\pace-progress\themes\green
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,324 pace-theme-barber-shop.css
+02/08/2022  02:03 AM               877 pace-theme-big-counter.css
+02/08/2022  02:03 AM             5,115 pace-theme-bounce.css
+02/08/2022  02:03 AM             2,820 pace-theme-center-atom.css
+02/08/2022  02:03 AM             2,186 pace-theme-center-circle.css
+02/08/2022  02:03 AM             1,623 pace-theme-center-radar.css
+02/08/2022  02:03 AM             1,035 pace-theme-center-simple.css
+02/08/2022  02:03 AM             2,002 pace-theme-corner-indicator.css
+02/08/2022  02:03 AM               456 pace-theme-fill-left.css
+02/08/2022  02:03 AM             2,205 pace-theme-flash.css
+02/08/2022  02:03 AM               899 pace-theme-flat-top.css
+02/08/2022  02:03 AM             9,491 pace-theme-loading-bar.css
+02/08/2022  02:03 AM             3,064 pace-theme-mac-osx.css
+02/08/2022  02:03 AM            35,300 pace-theme-material.css
+02/08/2022  02:03 AM               423 pace-theme-minimal.css
+              15 File(s)         70,820 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\pace-progress\themes\orange
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,324 pace-theme-barber-shop.css
+02/08/2022  02:03 AM               877 pace-theme-big-counter.css
+02/08/2022  02:03 AM             5,115 pace-theme-bounce.css
+02/08/2022  02:03 AM             2,820 pace-theme-center-atom.css
+02/08/2022  02:03 AM             2,186 pace-theme-center-circle.css
+02/08/2022  02:03 AM             1,623 pace-theme-center-radar.css
+02/08/2022  02:03 AM             1,035 pace-theme-center-simple.css
+02/08/2022  02:03 AM             2,002 pace-theme-corner-indicator.css
+02/08/2022  02:03 AM               456 pace-theme-fill-left.css
+02/08/2022  02:03 AM             2,205 pace-theme-flash.css
+02/08/2022  02:03 AM               899 pace-theme-flat-top.css
+02/08/2022  02:03 AM             9,491 pace-theme-loading-bar.css
+02/08/2022  02:03 AM             3,064 pace-theme-mac-osx.css
+02/08/2022  02:03 AM            35,300 pace-theme-material.css
+02/08/2022  02:03 AM               423 pace-theme-minimal.css
+              15 File(s)         70,820 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\pace-progress\themes\pink
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,324 pace-theme-barber-shop.css
+02/08/2022  02:03 AM               877 pace-theme-big-counter.css
+02/08/2022  02:03 AM             5,115 pace-theme-bounce.css
+02/08/2022  02:03 AM             2,820 pace-theme-center-atom.css
+02/08/2022  02:03 AM             2,186 pace-theme-center-circle.css
+02/08/2022  02:03 AM             1,623 pace-theme-center-radar.css
+02/08/2022  02:03 AM             1,035 pace-theme-center-simple.css
+02/08/2022  02:03 AM             2,002 pace-theme-corner-indicator.css
+02/08/2022  02:03 AM               456 pace-theme-fill-left.css
+02/08/2022  02:03 AM             2,205 pace-theme-flash.css
+02/08/2022  02:03 AM               899 pace-theme-flat-top.css
+02/08/2022  02:03 AM             9,491 pace-theme-loading-bar.css
+02/08/2022  02:03 AM             3,064 pace-theme-mac-osx.css
+02/08/2022  02:03 AM            35,300 pace-theme-material.css
+02/08/2022  02:03 AM               423 pace-theme-minimal.css
+              15 File(s)         70,820 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\pace-progress\themes\purple
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,324 pace-theme-barber-shop.css
+02/08/2022  02:03 AM               877 pace-theme-big-counter.css
+02/08/2022  02:03 AM             5,115 pace-theme-bounce.css
+02/08/2022  02:03 AM             2,820 pace-theme-center-atom.css
+02/08/2022  02:03 AM             2,186 pace-theme-center-circle.css
+02/08/2022  02:03 AM             1,623 pace-theme-center-radar.css
+02/08/2022  02:03 AM             1,035 pace-theme-center-simple.css
+02/08/2022  02:03 AM             2,002 pace-theme-corner-indicator.css
+02/08/2022  02:03 AM               456 pace-theme-fill-left.css
+02/08/2022  02:03 AM             2,205 pace-theme-flash.css
+02/08/2022  02:03 AM               899 pace-theme-flat-top.css
+02/08/2022  02:03 AM             9,491 pace-theme-loading-bar.css
+02/08/2022  02:03 AM             3,064 pace-theme-mac-osx.css
+02/08/2022  02:03 AM            35,300 pace-theme-material.css
+02/08/2022  02:03 AM               423 pace-theme-minimal.css
+              15 File(s)         70,820 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\pace-progress\themes\red
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,324 pace-theme-barber-shop.css
+02/08/2022  02:03 AM               876 pace-theme-big-counter.css
+02/08/2022  02:03 AM             5,115 pace-theme-bounce.css
+02/08/2022  02:03 AM             2,820 pace-theme-center-atom.css
+02/08/2022  02:03 AM             2,185 pace-theme-center-circle.css
+02/08/2022  02:03 AM             1,623 pace-theme-center-radar.css
+02/08/2022  02:03 AM             1,035 pace-theme-center-simple.css
+02/08/2022  02:03 AM             2,002 pace-theme-corner-indicator.css
+02/08/2022  02:03 AM               455 pace-theme-fill-left.css
+02/08/2022  02:03 AM             2,205 pace-theme-flash.css
+02/08/2022  02:03 AM               899 pace-theme-flat-top.css
+02/08/2022  02:03 AM             9,491 pace-theme-loading-bar.css
+02/08/2022  02:03 AM             3,064 pace-theme-mac-osx.css
+02/08/2022  02:03 AM            35,300 pace-theme-material.css
+02/08/2022  02:03 AM               423 pace-theme-minimal.css
+              15 File(s)         70,817 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\pace-progress\themes\silver
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,324 pace-theme-barber-shop.css
+02/08/2022  02:03 AM               878 pace-theme-big-counter.css
+02/08/2022  02:03 AM             5,115 pace-theme-bounce.css
+02/08/2022  02:03 AM             2,820 pace-theme-center-atom.css
+02/08/2022  02:03 AM             2,187 pace-theme-center-circle.css
+02/08/2022  02:03 AM             1,623 pace-theme-center-radar.css
+02/08/2022  02:03 AM             1,035 pace-theme-center-simple.css
+02/08/2022  02:03 AM             2,002 pace-theme-corner-indicator.css
+02/08/2022  02:03 AM               457 pace-theme-fill-left.css
+02/08/2022  02:03 AM             2,205 pace-theme-flash.css
+02/08/2022  02:03 AM               899 pace-theme-flat-top.css
+02/08/2022  02:03 AM             9,491 pace-theme-loading-bar.css
+02/08/2022  02:03 AM             3,064 pace-theme-mac-osx.css
+02/08/2022  02:03 AM            35,300 pace-theme-material.css
+02/08/2022  02:03 AM               423 pace-theme-minimal.css
+              15 File(s)         70,823 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\pace-progress\themes\white
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,324 pace-theme-barber-shop.css
+02/08/2022  02:03 AM               878 pace-theme-big-counter.css
+02/08/2022  02:03 AM             5,115 pace-theme-bounce.css
+02/08/2022  02:03 AM             2,820 pace-theme-center-atom.css
+02/08/2022  02:03 AM             2,187 pace-theme-center-circle.css
+02/08/2022  02:03 AM             1,623 pace-theme-center-radar.css
+02/08/2022  02:03 AM             1,035 pace-theme-center-simple.css
+02/08/2022  02:03 AM             2,002 pace-theme-corner-indicator.css
+02/08/2022  02:03 AM               457 pace-theme-fill-left.css
+02/08/2022  02:03 AM             2,205 pace-theme-flash.css
+02/08/2022  02:03 AM               899 pace-theme-flat-top.css
+02/08/2022  02:03 AM             9,491 pace-theme-loading-bar.css
+02/08/2022  02:03 AM             3,064 pace-theme-mac-osx.css
+02/08/2022  02:03 AM            35,300 pace-theme-material.css
+02/08/2022  02:03 AM               423 pace-theme-minimal.css
+              15 File(s)         70,823 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\pace-progress\themes\yellow
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             3,324 pace-theme-barber-shop.css
+02/08/2022  02:03 AM               877 pace-theme-big-counter.css
+02/08/2022  02:03 AM             5,115 pace-theme-bounce.css
+02/08/2022  02:03 AM             2,820 pace-theme-center-atom.css
+02/08/2022  02:03 AM             2,186 pace-theme-center-circle.css
+02/08/2022  02:03 AM             1,623 pace-theme-center-radar.css
+02/08/2022  02:03 AM             1,035 pace-theme-center-simple.css
+02/08/2022  02:03 AM             2,002 pace-theme-corner-indicator.css
+02/08/2022  02:03 AM               456 pace-theme-fill-left.css
+02/08/2022  02:03 AM             2,205 pace-theme-flash.css
+02/08/2022  02:03 AM               899 pace-theme-flat-top.css
+02/08/2022  02:03 AM             9,491 pace-theme-loading-bar.css
+02/08/2022  02:03 AM             3,064 pace-theme-mac-osx.css
+02/08/2022  02:03 AM            35,300 pace-theme-material.css
+02/08/2022  02:03 AM               423 pace-theme-minimal.css
+              15 File(s)         70,820 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\pdfmake
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM         2,769,807 pdfmake.js
+02/08/2022  02:03 AM         3,646,838 pdfmake.js.map
+02/08/2022  02:03 AM         1,348,857 pdfmake.min.js
+02/08/2022  02:03 AM         4,022,980 pdfmake.min.js.map
+02/08/2022  02:03 AM           812,001 vfs_fonts.js
+               5 File(s)     12,600,483 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\popper
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+07/18/2026  06:34 PM    <DIR>          esm
+02/08/2022  02:03 AM            33,894 popper-utils.js
+02/08/2022  02:03 AM            61,481 popper-utils.js.map
+02/08/2022  02:03 AM            10,201 popper-utils.min.js
+02/08/2022  02:03 AM            53,753 popper-utils.min.js.map
+02/08/2022  02:03 AM            84,861 popper.js
+02/08/2022  02:03 AM           140,064 popper.js.map
+02/08/2022  02:03 AM            19,903 popper.min.js
+02/08/2022  02:03 AM           125,107 popper.min.js.map
+07/18/2026  06:34 PM    <DIR>          umd
+               8 File(s)        529,264 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\popper\esm
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM            35,566 popper-utils.js
+02/08/2022  02:03 AM            61,746 popper-utils.js.map
+02/08/2022  02:03 AM            10,654 popper-utils.min.js
+02/08/2022  02:03 AM            53,959 popper-utils.min.js.map
+02/08/2022  02:03 AM            88,482 popper.js
+02/08/2022  02:03 AM           140,737 popper.js.map
+02/08/2022  02:03 AM            21,204 popper.min.js
+02/08/2022  02:03 AM           125,307 popper.min.js.map
+               8 File(s)        537,655 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\popper\umd
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM            36,668 popper-utils.js
+02/08/2022  02:03 AM            61,788 popper-utils.js.map
+02/08/2022  02:03 AM            10,813 popper-utils.min.js
+02/08/2022  02:03 AM            53,756 popper-utils.min.js.map
+02/08/2022  02:03 AM            88,736 popper.js
+02/08/2022  02:03 AM             3,114 popper.js.flow
+02/08/2022  02:03 AM           140,747 popper.js.map
+02/08/2022  02:03 AM            21,233 popper.min.js
+02/08/2022  02:03 AM           123,754 popper.min.js.map
+               9 File(s)        540,609 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\raphael
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,109 Gruntfile.js
+02/08/2022  02:03 AM             1,083 license.txt
+02/08/2022  02:03 AM           310,628 raphael.js
+02/08/2022  02:03 AM            93,167 raphael.min.js
+02/08/2022  02:03 AM           295,398 raphael.no-deps.js
+02/08/2022  02:03 AM            90,216 raphael.no-deps.min.js
+               6 File(s)        792,601 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\select2
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+07/18/2026  06:34 PM    <DIR>          css
+07/18/2026  06:34 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\select2\css
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM            17,358 select2.css
+02/08/2022  02:03 AM            14,966 select2.min.css
+               2 File(s)         32,324 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\select2\js
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+07/18/2026  06:34 PM    <DIR>          i18n
+02/08/2022  02:03 AM           173,566 select2.full.js
+02/08/2022  02:03 AM            79,172 select2.full.min.js
+02/08/2022  02:03 AM           153,589 select2.js
+02/08/2022  02:03 AM            70,851 select2.min.js
+               4 File(s)        477,178 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\select2\js\i18n
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM               866 af.js
+02/08/2022  02:03 AM               905 ar.js
+02/08/2022  02:03 AM               721 az.js
+02/08/2022  02:03 AM               968 bg.js
+02/08/2022  02:03 AM             1,291 bn.js
+02/08/2022  02:03 AM               965 bs.js
+02/08/2022  02:03 AM             1,802 build.txt
+02/08/2022  02:03 AM               900 ca.js
+02/08/2022  02:03 AM             1,292 cs.js
+02/08/2022  02:03 AM               828 da.js
+02/08/2022  02:03 AM               866 de.js
+02/08/2022  02:03 AM             1,017 dsb.js
+02/08/2022  02:03 AM             1,182 el.js
+02/08/2022  02:03 AM               844 en.js
+02/08/2022  02:03 AM               922 es.js
+02/08/2022  02:03 AM               801 et.js
+02/08/2022  02:03 AM               868 eu.js
+02/08/2022  02:03 AM             1,023 fa.js
+02/08/2022  02:03 AM               803 fi.js
+02/08/2022  02:03 AM               924 fr.js
+02/08/2022  02:03 AM               924 gl.js
+02/08/2022  02:03 AM               984 he.js
+02/08/2022  02:03 AM             1,175 hi.js
+02/08/2022  02:03 AM               852 hr.js
+02/08/2022  02:03 AM             1,018 hsb.js
+02/08/2022  02:03 AM               831 hu.js
+02/08/2022  02:03 AM             1,028 hy.js
+02/08/2022  02:03 AM               768 id.js
+02/08/2022  02:03 AM               807 is.js
+02/08/2022  02:03 AM               897 it.js
+02/08/2022  02:03 AM               862 ja.js
+02/08/2022  02:03 AM             1,195 ka.js
+02/08/2022  02:03 AM             1,088 km.js
+02/08/2022  02:03 AM               855 ko.js
+02/08/2022  02:03 AM               944 lt.js
+02/08/2022  02:03 AM               900 lv.js
+02/08/2022  02:03 AM             1,038 mk.js
+02/08/2022  02:03 AM               811 ms.js
+02/08/2022  02:03 AM               778 nb.js
+02/08/2022  02:03 AM             1,357 ne.js
+02/08/2022  02:03 AM               904 nl.js
+02/08/2022  02:03 AM               947 pl.js
+02/08/2022  02:03 AM             1,049 ps.js
+02/08/2022  02:03 AM               876 pt-BR.js
+02/08/2022  02:03 AM               878 pt.js
+02/08/2022  02:03 AM               938 ro.js
+02/08/2022  02:03 AM             1,171 ru.js
+02/08/2022  02:03 AM             1,306 sk.js
+02/08/2022  02:03 AM               925 sl.js
+02/08/2022  02:03 AM               903 sq.js
+02/08/2022  02:03 AM             1,109 sr-Cyrl.js
+02/08/2022  02:03 AM               980 sr.js
+02/08/2022  02:03 AM               786 sv.js
+02/08/2022  02:03 AM             1,074 th.js
+02/08/2022  02:03 AM               771 tk.js
+02/08/2022  02:03 AM               775 tr.js
+02/08/2022  02:03 AM             1,156 uk.js
+02/08/2022  02:03 AM               796 vi.js
+02/08/2022  02:03 AM               768 zh-CN.js
+02/08/2022  02:03 AM               707 zh-TW.js
+              60 File(s)         57,719 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\select2-bootstrap4-theme
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,698 select2-bootstrap4.css
+02/08/2022  02:03 AM             6,705 select2-bootstrap4.min.css
+               2 File(s)         14,403 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\sparklines
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,219 sparkline.js
+02/08/2022  02:03 AM             6,079 sparkline.mjs
+               2 File(s)         13,298 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\summernote
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+07/18/2026  06:34 PM    <DIR>          font
+07/18/2026  06:34 PM    <DIR>          lang
+07/18/2026  06:34 PM    <DIR>          plugin
+02/08/2022  02:03 AM            23,436 summernote-bs4.css
+02/08/2022  02:03 AM            28,579 summernote-bs4.css.map
+02/08/2022  02:03 AM           324,692 summernote-bs4.js
+02/08/2022  02:03 AM           562,440 summernote-bs4.js.map
+02/08/2022  02:03 AM            19,513 summernote-bs4.min.css
+02/08/2022  02:03 AM           153,030 summernote-bs4.min.js
+02/08/2022  02:03 AM                85 summernote-bs4.min.js.LICENSE.txt
+02/08/2022  02:03 AM           427,683 summernote-bs4.min.js.map
+02/08/2022  02:03 AM            23,436 summernote-bs5.css
+02/08/2022  02:03 AM            28,579 summernote-bs5.css.map
+02/08/2022  02:03 AM           324,652 summernote-bs5.js
+02/08/2022  02:03 AM           562,412 summernote-bs5.js.map
+02/08/2022  02:03 AM            19,513 summernote-bs5.min.css
+02/08/2022  02:03 AM           152,989 summernote-bs5.min.js
+02/08/2022  02:03 AM            38,067 summernote-lite.css
+02/08/2022  02:03 AM            51,929 summernote-lite.css.map
+02/08/2022  02:03 AM           345,570 summernote-lite.js
+02/08/2022  02:03 AM           601,067 summernote-lite.js.map
+02/08/2022  02:03 AM            30,595 summernote-lite.min.css
+02/08/2022  02:03 AM           164,908 summernote-lite.min.js
+02/08/2022  02:03 AM                85 summernote-lite.min.js.LICENSE.txt
+02/08/2022  02:03 AM           456,334 summernote-lite.min.js.map
+02/08/2022  02:03 AM            23,275 summernote.css
+02/08/2022  02:03 AM            52,627 summernote.css.map
+02/08/2022  02:03 AM           324,333 summernote.js
+02/08/2022  02:03 AM           561,846 summernote.js.map
+02/08/2022  02:03 AM            19,392 summernote.min.css
+02/08/2022  02:03 AM           152,731 summernote.min.js
+02/08/2022  02:03 AM                85 summernote.min.js.LICENSE.txt
+02/08/2022  02:03 AM           427,187 summernote.min.js.map
+              30 File(s)      5,901,070 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\summernote\font
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM            14,068 summernote.eot
+02/08/2022  02:03 AM                32 summernote.hash
+02/08/2022  02:03 AM            13,892 summernote.ttf
+02/08/2022  02:03 AM             8,376 summernote.woff
+02/08/2022  02:03 AM             6,948 summernote.woff2
+               5 File(s)         43,316 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\summernote\lang
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             6,850 summernote-ar-AR.js
+02/08/2022  02:03 AM            11,605 summernote-ar-AR.js.map
+02/08/2022  02:03 AM             4,912 summernote-ar-AR.min.js
+02/08/2022  02:03 AM                85 summernote-ar-AR.min.js.LICENSE.txt
+02/08/2022  02:03 AM             6,566 summernote-az-AZ.js
+02/08/2022  02:03 AM            11,369 summernote-az-AZ.js.map
+02/08/2022  02:03 AM             4,332 summernote-az-AZ.min.js
+02/08/2022  02:03 AM                85 summernote-az-AZ.min.js.LICENSE.txt
+02/08/2022  02:03 AM             7,214 summernote-bg-BG.js
+02/08/2022  02:03 AM            12,007 summernote-bg-BG.js.map
+02/08/2022  02:03 AM             5,269 summernote-bg-BG.min.js
+02/08/2022  02:03 AM                85 summernote-bg-BG.min.js.LICENSE.txt
+02/08/2022  02:03 AM             9,686 summernote-bn-BD.js
+02/08/2022  02:03 AM            14,617 summernote-bn-BD.js.map
+02/08/2022  02:03 AM             7,706 summernote-bn-BD.min.js
+02/08/2022  02:03 AM             5,988 summernote-ca-ES.js
+02/08/2022  02:03 AM            10,756 summernote-ca-ES.js.map
+02/08/2022  02:03 AM             4,043 summernote-ca-ES.min.js
+02/08/2022  02:03 AM                85 summernote-ca-ES.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,895 summernote-cs-CZ.js
+02/08/2022  02:03 AM            10,422 summernote-cs-CZ.js.map
+02/08/2022  02:03 AM             4,017 summernote-cs-CZ.min.js
+02/08/2022  02:03 AM                85 summernote-cs-CZ.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,772 summernote-da-DK.js
+02/08/2022  02:03 AM            10,520 summernote-da-DK.js.map
+02/08/2022  02:03 AM             3,837 summernote-da-DK.min.js
+02/08/2022  02:03 AM                85 summernote-da-DK.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,792 summernote-de-CH.js
+02/08/2022  02:03 AM            11,156 summernote-de-CH.js.map
+02/08/2022  02:03 AM             3,896 summernote-de-CH.min.js
+02/08/2022  02:03 AM             5,792 summernote-de-DE.js
+02/08/2022  02:03 AM            11,155 summernote-de-DE.js.map
+02/08/2022  02:03 AM             3,896 summernote-de-DE.min.js
+02/08/2022  02:03 AM                85 summernote-de-DE.min.js.LICENSE.txt
+02/08/2022  02:03 AM             8,217 summernote-el-GR.js
+02/08/2022  02:03 AM            13,239 summernote-el-GR.js.map
+02/08/2022  02:03 AM             6,212 summernote-el-GR.min.js
+02/08/2022  02:03 AM                85 summernote-el-GR.min.js.LICENSE.txt
+02/08/2022  02:03 AM             9,183 summernote-en-US.js
+02/08/2022  02:03 AM            13,050 summernote-en-US.js.map
+02/08/2022  02:03 AM             4,604 summernote-en-US.min.js
+02/08/2022  02:03 AM             6,351 summernote-es-ES.js
+02/08/2022  02:03 AM            11,901 summernote-es-ES.js.map
+02/08/2022  02:03 AM             4,410 summernote-es-ES.min.js
+02/08/2022  02:03 AM                85 summernote-es-ES.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,818 summernote-es-EU.js
+02/08/2022  02:03 AM            10,534 summernote-es-EU.js.map
+02/08/2022  02:03 AM             3,893 summernote-es-EU.min.js
+02/08/2022  02:03 AM                85 summernote-es-EU.min.js.LICENSE.txt
+02/08/2022  02:03 AM             6,704 summernote-fa-IR.js
+02/08/2022  02:03 AM            11,448 summernote-fa-IR.js.map
+02/08/2022  02:03 AM             4,776 summernote-fa-IR.min.js
+02/08/2022  02:03 AM                85 summernote-fa-IR.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,677 summernote-fi-FI.js
+02/08/2022  02:03 AM            10,335 summernote-fi-FI.js.map
+02/08/2022  02:03 AM             3,769 summernote-fi-FI.min.js
+02/08/2022  02:03 AM                85 summernote-fi-FI.min.js.LICENSE.txt
+02/08/2022  02:03 AM             6,303 summernote-fr-FR.js
+02/08/2022  02:03 AM            11,110 summernote-fr-FR.js.map
+02/08/2022  02:03 AM             4,360 summernote-fr-FR.min.js
+02/08/2022  02:03 AM                85 summernote-fr-FR.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,933 summernote-gl-ES.js
+02/08/2022  02:03 AM            10,685 summernote-gl-ES.js.map
+02/08/2022  02:03 AM             4,005 summernote-gl-ES.min.js
+02/08/2022  02:03 AM                85 summernote-gl-ES.min.js.LICENSE.txt
+02/08/2022  02:03 AM             6,022 summernote-he-IL.js
+02/08/2022  02:03 AM            10,755 summernote-he-IL.js.map
+02/08/2022  02:03 AM             4,087 summernote-he-IL.min.js
+02/08/2022  02:03 AM                85 summernote-he-IL.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,715 summernote-hr-HR.js
+02/08/2022  02:03 AM            10,463 summernote-hr-HR.js.map
+02/08/2022  02:03 AM             3,780 summernote-hr-HR.min.js
+02/08/2022  02:03 AM                85 summernote-hr-HR.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,986 summernote-hu-HU.js
+02/08/2022  02:03 AM            10,736 summernote-hu-HU.js.map
+02/08/2022  02:03 AM             4,058 summernote-hu-HU.min.js
+02/08/2022  02:03 AM                85 summernote-hu-HU.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,834 summernote-id-ID.js
+02/08/2022  02:03 AM            10,571 summernote-id-ID.js.map
+02/08/2022  02:03 AM             3,906 summernote-id-ID.min.js
+02/08/2022  02:03 AM                85 summernote-id-ID.min.js.LICENSE.txt
+02/08/2022  02:03 AM             6,009 summernote-it-IT.js
+02/08/2022  02:03 AM            10,775 summernote-it-IT.js.map
+02/08/2022  02:03 AM             4,072 summernote-it-IT.min.js
+02/08/2022  02:03 AM                85 summernote-it-IT.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,624 summernote-ja-JP.js
+02/08/2022  02:03 AM            10,325 summernote-ja-JP.js.map
+02/08/2022  02:03 AM             3,696 summernote-ja-JP.min.js
+02/08/2022  02:03 AM                85 summernote-ja-JP.min.js.LICENSE.txt
+02/08/2022  02:03 AM             6,138 summernote-ko-KR.js
+02/08/2022  02:03 AM            10,922 summernote-ko-KR.js.map
+02/08/2022  02:03 AM             4,190 summernote-ko-KR.min.js
+02/08/2022  02:03 AM                85 summernote-ko-KR.min.js.LICENSE.txt
+02/08/2022  02:03 AM             6,043 summernote-lt-LT.js
+02/08/2022  02:03 AM            10,806 summernote-lt-LT.js.map
+02/08/2022  02:03 AM             4,108 summernote-lt-LT.min.js
+02/08/2022  02:03 AM                85 summernote-lt-LT.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,965 summernote-lt-LV.js
+02/08/2022  02:03 AM            11,252 summernote-lt-LV.js.map
+02/08/2022  02:03 AM             4,089 summernote-lt-LV.min.js
+02/08/2022  02:03 AM                85 summernote-lt-LV.min.js.LICENSE.txt
+02/08/2022  02:03 AM             6,722 summernote-mn-MN.js
+02/08/2022  02:03 AM            11,483 summernote-mn-MN.js.map
+02/08/2022  02:03 AM             4,743 summernote-mn-MN.min.js
+02/08/2022  02:03 AM                85 summernote-mn-MN.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,741 summernote-nb-NO.js
+02/08/2022  02:03 AM            10,444 summernote-nb-NO.js.map
+02/08/2022  02:03 AM             3,823 summernote-nb-NO.min.js
+02/08/2022  02:03 AM                85 summernote-nb-NO.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,882 summernote-nl-NL.js
+02/08/2022  02:03 AM            10,635 summernote-nl-NL.js.map
+02/08/2022  02:03 AM             3,954 summernote-nl-NL.min.js
+02/08/2022  02:03 AM                85 summernote-nl-NL.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,855 summernote-pl-PL.js
+02/08/2022  02:03 AM            10,600 summernote-pl-PL.js.map
+02/08/2022  02:03 AM             3,927 summernote-pl-PL.min.js
+02/08/2022  02:03 AM                85 summernote-pl-PL.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,920 summernote-pt-BR.js
+02/08/2022  02:03 AM            10,709 summernote-pt-BR.js.map
+02/08/2022  02:03 AM             3,982 summernote-pt-BR.min.js
+02/08/2022  02:03 AM                85 summernote-pt-BR.min.js.LICENSE.txt
+02/08/2022  02:03 AM             6,042 summernote-pt-PT.js
+02/08/2022  02:03 AM            10,799 summernote-pt-PT.js.map
+02/08/2022  02:03 AM             4,114 summernote-pt-PT.min.js
+02/08/2022  02:03 AM                85 summernote-pt-PT.min.js.LICENSE.txt
+02/08/2022  02:03 AM             6,075 summernote-ro-RO.js
+02/08/2022  02:03 AM            10,832 summernote-ro-RO.js.map
+02/08/2022  02:03 AM             4,147 summernote-ro-RO.min.js
+02/08/2022  02:03 AM                85 summernote-ro-RO.min.js.LICENSE.txt
+02/08/2022  02:03 AM             7,929 summernote-ru-RU.js
+02/08/2022  02:03 AM            12,739 summernote-ru-RU.js.map
+02/08/2022  02:03 AM             5,991 summernote-ru-RU.min.js
+02/08/2022  02:03 AM                85 summernote-ru-RU.min.js.LICENSE.txt
+02/08/2022  02:03 AM             6,052 summernote-sk-SK.js
+02/08/2022  02:03 AM            10,856 summernote-sk-SK.js.map
+02/08/2022  02:03 AM             4,107 summernote-sk-SK.min.js
+02/08/2022  02:03 AM                85 summernote-sk-SK.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,839 summernote-sl-SI.js
+02/08/2022  02:03 AM            10,599 summernote-sl-SI.js.map
+02/08/2022  02:03 AM             3,904 summernote-sl-SI.min.js
+02/08/2022  02:03 AM                85 summernote-sl-SI.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,731 summernote-sr-RS-Latin.js
+02/08/2022  02:03 AM            10,483 summernote-sr-RS-Latin.js.map
+02/08/2022  02:03 AM             3,790 summernote-sr-RS-Latin.min.js
+02/08/2022  02:03 AM                85 summernote-sr-RS-Latin.min.js.LICENSE.txt
+02/08/2022  02:03 AM             6,453 summernote-sr-RS.js
+02/08/2022  02:03 AM            11,198 summernote-sr-RS.js.map
+02/08/2022  02:03 AM             4,518 summernote-sr-RS.min.js
+02/08/2022  02:03 AM                85 summernote-sr-RS.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,797 summernote-sv-SE.js
+02/08/2022  02:03 AM            10,586 summernote-sv-SE.js.map
+02/08/2022  02:03 AM             3,852 summernote-sv-SE.min.js
+02/08/2022  02:03 AM                85 summernote-sv-SE.min.js.LICENSE.txt
+02/08/2022  02:03 AM             7,428 summernote-ta-IN.js
+02/08/2022  02:03 AM            12,173 summernote-ta-IN.js.map
+02/08/2022  02:03 AM             5,493 summernote-ta-IN.min.js
+02/08/2022  02:03 AM                85 summernote-ta-IN.min.js.LICENSE.txt
+02/08/2022  02:03 AM             8,043 summernote-th-TH.js
+02/08/2022  02:03 AM            12,790 summernote-th-TH.js.map
+02/08/2022  02:03 AM             6,114 summernote-th-TH.min.js
+02/08/2022  02:03 AM                85 summernote-th-TH.min.js.LICENSE.txt
+02/08/2022  02:03 AM             6,178 summernote-tr-TR.js
+02/08/2022  02:03 AM            11,009 summernote-tr-TR.js.map
+02/08/2022  02:03 AM             4,230 summernote-tr-TR.min.js
+02/08/2022  02:03 AM                85 summernote-tr-TR.min.js.LICENSE.txt
+02/08/2022  02:03 AM             6,962 summernote-uk-UA.js
+02/08/2022  02:03 AM            11,765 summernote-uk-UA.js.map
+02/08/2022  02:03 AM             5,017 summernote-uk-UA.min.js
+02/08/2022  02:03 AM                85 summernote-uk-UA.min.js.LICENSE.txt
+02/08/2022  02:03 AM             4,912 summernote-uz-UZ.js
+02/08/2022  02:03 AM             8,566 summernote-uz-UZ.js.map
+02/08/2022  02:03 AM             3,456 summernote-uz-UZ.min.js
+02/08/2022  02:03 AM                85 summernote-uz-UZ.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,724 summernote-vi-VN.js
+02/08/2022  02:03 AM            10,464 summernote-vi-VN.js.map
+02/08/2022  02:03 AM             3,789 summernote-vi-VN.min.js
+02/08/2022  02:03 AM                85 summernote-vi-VN.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,332 summernote-zh-CN.js
+02/08/2022  02:03 AM            10,564 summernote-zh-CN.js.map
+02/08/2022  02:03 AM             3,456 summernote-zh-CN.min.js
+02/08/2022  02:03 AM                85 summernote-zh-CN.min.js.LICENSE.txt
+02/08/2022  02:03 AM             5,559 summernote-zh-TW.js
+02/08/2022  02:03 AM            10,283 summernote-zh-TW.js.map
+02/08/2022  02:03 AM             3,624 summernote-zh-TW.min.js
+02/08/2022  02:03 AM                85 summernote-zh-TW.min.js.LICENSE.txt
+             185 File(s)      1,027,038 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\summernote\plugin
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+07/18/2026  06:34 PM    <DIR>          databasic
+07/18/2026  06:34 PM    <DIR>          hello
+07/18/2026  06:34 PM    <DIR>          specialchars
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\summernote\plugin\databasic
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM               254 summernote-ext-databasic.css
+02/08/2022  02:03 AM             8,232 summernote-ext-databasic.js
+               2 File(s)          8,486 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\summernote\plugin\hello
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             2,596 summernote-ext-hello.js
+               1 File(s)          2,596 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\summernote\plugin\specialchars
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM            10,459 summernote-ext-specialchars.js
+               1 File(s)         10,459 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\sweetalert2
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM           132,622 sweetalert2.all.js
+02/08/2022  02:03 AM            67,428 sweetalert2.all.min.js
+02/08/2022  02:03 AM            29,903 sweetalert2.css
+02/08/2022  02:03 AM           108,104 sweetalert2.js
+02/08/2022  02:03 AM            24,260 sweetalert2.min.css
+02/08/2022  02:03 AM            42,910 sweetalert2.min.js
+               6 File(s)        405,227 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\sweetalert2-theme-bootstrap-4
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM            39,874 bootstrap-4.css
+02/08/2022  02:03 AM            32,615 bootstrap-4.min.css
+               2 File(s)         72,489 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\tempusdominus-bootstrap-4
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+07/18/2026  06:34 PM    <DIR>          css
+07/18/2026  06:34 PM    <DIR>          js
+               0 File(s)              0 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\tempusdominus-bootstrap-4\css
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM            13,043 tempusdominus-bootstrap-4.css
+02/08/2022  02:03 AM            11,967 tempusdominus-bootstrap-4.min.css
+               2 File(s)         25,010 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\tempusdominus-bootstrap-4\js
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM           109,766 tempusdominus-bootstrap-4.js
+02/08/2022  02:03 AM            61,588 tempusdominus-bootstrap-4.min.js
+               2 File(s)        171,354 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\toastr
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM             7,575 toastr.css
+02/08/2022  02:03 AM            25,633 toastr.js.map
+02/08/2022  02:03 AM             6,454 toastr.min.css
+02/08/2022  02:03 AM             5,251 toastr.min.js
+               4 File(s)         44,913 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\uplot
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+02/08/2022  02:03 AM           121,074 uPlot.cjs.js
+02/08/2022  02:03 AM           121,064 uPlot.esm.js
+02/08/2022  02:03 AM           125,157 uPlot.iife.js
+02/08/2022  02:03 AM            43,457 uPlot.iife.min.js
+02/08/2022  02:03 AM             1,883 uPlot.min.css
+               5 File(s)        412,635 bytes
+
+ Directory of D:\Projects\IMS\ci4\public\assets\plugins\xlsx
+
+07/18/2026  06:34 PM    <DIR>          .
+07/18/2026  06:34 PM    <DIR>          ..
+07/15/2026  05:53 PM           951,904 xlsx.full.min.js
+               1 File(s)        951,904 bytes
+
+     Total Files Listed:
+            2066 File(s)     86,732,827 bytes
+             881 Dir(s)  534,611,595,264 bytes free
